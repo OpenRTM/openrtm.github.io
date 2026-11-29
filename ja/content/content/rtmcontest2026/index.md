@@ -97,7 +97,8 @@ RTミドルウエアは、ロボットを構成する様々な要素をモジュ
   <tr>
     <td>1G3-01</td>
     <td>10:40-10:55</td>
-    <td><a href="">AI による電子基板の対話型作業支援・故障診断システム</a>(no_link)</td>
+    <td><a href="https://asahi916.github.io/AI-/">AI による電子基板の対話型作業支援・故障診断システム</a>(githubにリン
+クしました)</td>
     <td> 飯田 航世、江本 航、奥山 あさひ、丸山 寛歩、<br>（芝浦工業大学附属中学校 ）<br>
         髙橋 聖一 （芝浦工業大学 ）<br>
         米川 大地、山岡 佳代、<br>（芝浦工業大学附属中学高等学校 ）<br>
@@ -107,7 +108,8 @@ RTミドルウエアは、ロボットを構成する様々な要素をモジュ
   <tr>
     <td>1G3-02</td>
     <td>10:55-11:10</td>
-    <td><a href="">Apple Watch のデータを利用した多目的 RTM の開発</a>(no_link)</td>
+    <td><a href="https://github.com/c22187yk-sys/SUSUMURAKO">Apple Watch のデータを利用した多目的 RTM の開発</a>(githubにリン
+クしました)</td>
     <td> 松村 怜、小島 晄、鈴木 翔太、<br>（芝浦工業大学附属高等学校）<br> 
          米川 大地、山岡 佳代、<br>（芝浦工業大学附属中学高等学校 ）<br>
          日暮 大地、佐々木　毅、（芝浦工業大学 ）</td>
@@ -282,8 +284,10 @@ SI2026の申込方法、申込および原稿〆切および具体的な開催�
 <!--（[応募作品](http://www.openrtm.org/openrtm/contests/2024)（Projectページはリンク切れです））-->
   - （[応募作品]()）(no_link)
 - [RTミドルウエアコンテスト2025](../rtmcontest2025)      
-<!---（[応募作品](http://www.openrtm.org/openrtm/contests/2025)（Projectページはリンク切れです））
-  - （[応募作品]()）(no_link) --->
+<!--
+（[応募作品](http://www.openrtm.org/openrtm/contests/2025)（Projectページはリンク切れです））
+  - （[応募作品]()）(no_link)
+-->
   - <a href="{{ site.baseurl }}/ja/project/contest_2025/project0026/">利用者の肌の情報と気象情報を用いたAI化粧品選出システムの開発 </a>
   - <a href="{{ site.baseurl }}/ja/project/contest_2025/project0048/">大型小売店向け自動走行案内ロボ『スマートカート』の開発</a>
   - <a href="{{ site.baseurl }}/ja/project/contest_2025/project1059/">RTミドルウェア対応組み込み機器開発をサポートするためツール「RTno2」の開発</a>

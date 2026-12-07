@@ -9,7 +9,7 @@ title: 大型小売店向け自動走行案内ロボ『スマートカート』�
 - 投稿者: root
 --->
 - 投稿日時: 水, 2025-11-05 14:13
-- 問合先（メールアドレス）: rtseisaku@gmail.com
+- 問合先（メールアドレス）: rtseisaku(a)gmail.com
 - OS: Linux
 - 言語: Python
 - Average: 0 まだ投票はありません

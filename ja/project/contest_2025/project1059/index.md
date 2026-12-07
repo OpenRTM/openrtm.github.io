@@ -11,7 +11,7 @@ title: RTミドルウェア対応組み込み機器開発をサポートする�
 - 投稿者: root
 -->
 - 投稿日時: 水, 2025-11-05 14:15
-- 問合先（メールアドレス）: test@openrtm.org
+- 問合先（メールアドレス）: test(a)openrtm.org
 - OS: Windows, Linux
 - OpenRTM ver.: 2.0
 - Average: 0 まだ投票はありません

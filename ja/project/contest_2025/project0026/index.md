@@ -10,7 +10,7 @@ title: 利用者の肌の情報と気象情報を用いたAI化粧品選出シ�
 - 投稿者: root
 --->
 - 投稿日時: 水, 2025-11-05 14:10
-- 問合先（メールアドレス）: mika.karasuda@gmail.com
+- 問合先（メールアドレス）: mika.karasuda(a)gmail.com
 - OS: Windows
 - 言語: Python
 - OpenRTM ver.: 2.0

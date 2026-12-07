@@ -11,7 +11,7 @@ title: コンテナ技術を活用したソフトウェアプロファイルに�
 - 投稿者: root
 -->
 - 投稿日時: 水, 2025-11-05 14:17
-- 問合先（メールアドレス）: 220447031@ccmailg.meijo-u.ac.jp
+- 問合先（メールアドレス）: 220447031(a)ccmailg.meijo-u.ac.jp
 - OS: Windows, Linux
 - 言語: Python
 - OpenRTM ver.: 1.2, 2.0

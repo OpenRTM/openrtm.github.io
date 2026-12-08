@@ -45,7 +45,7 @@ RTミドルウエアは、ロボットを構成する様々な要素をモジュ
 [計測自動制御学会(SICE)](http://www.sice.jp)の[システムインテグレーション部門講演会 (SI2026) ](https://sice-si.org/si2026/)の特別セッションとしての開催を予定しております。詳細が決まり次第こちらのページでご案内いたします。
 
 - 日時: 2026年12月8日(水)
-- 場所: [グランキューブ大阪（大阪市）](https://sice-si.org/si2026/under-construction.php)
+- 場所: [グランキューブ大阪（大阪市）](https://sice-si.org/si2026/under-construction.php)G室（会議室1004）
   - [グランキューブ大阪のアクセス](https://sice-si.org/conf/si2026/venue.php)(※準備中です)
 
 <!-- div align="left"><a href="map_251201.png"><img src="map_251201.png" width="30%;" align="center"></a></div -->

@@ -83,15 +83,20 @@ RTミドルウエアは、ロボットを構成する様々な要素をモジュ
   - ミーティング ID: 816 8947 8098 
   - パスコード: 739500 
 
+**最優秀賞**
+
+審査の結果、今年度の最優秀賞は該当なしとなりました。
+
 <table class="table-alt">
   <tr>
-    <td colspan="4" style="text-align: center;">2026年12月08日 10:40~</td>
+    <td colspan="5" style="text-align: center;">2026年12月08日 10:40~</td>
   </tr>
   <tr>
     <td>番号</td>
     <td>時間</td>
     <td>タイトル</td>
     <td>所属・氏名</td>
+    <td>受賞情報</td>
   </tr>
   <tr>
     <td>1G3-01</td>
@@ -103,6 +108,9 @@ RTミドルウエアは、ロボットを構成する様々な要素をモジュ
         米川 大地、山岡 佳代、<br>（芝浦工業大学附属中学高等学校 ）<br>
         佐々木　毅 （芝浦工業大学 ）<br>
 </td>
+    <td>日本ロボット工業会賞<br>
+フレッシャーズ賞<br>
+チェンジビジョン賞</td>
   </tr>
   <tr>
     <td>1G3-02</td>
@@ -112,12 +120,16 @@ RTミドルウエアは、ロボットを構成する様々な要素をモジュ
     <td> 松村 怜、小島 晄、鈴木 翔太、<br>（芝浦工業大学附属高等学校）<br> 
          米川 大地、山岡 佳代、<br>（芝浦工業大学附属中学高等学校 ）<br>
          日暮 大地、佐々木　毅、（芝浦工業大学 ）</td>
+    <td>SUGAR SWEET ROBOTICS賞<br>
+システムズエンジニアリング賞</td>
   </tr>
   <tr>
     <td>1G3-03</td>
     <td>11:10-11:25</td>
     <td><a href="https://github.com/MH-tmu2026/Robotized-Plant">植物とロボットを融合させたコミュニケーションシステム Robotized Plant の開発</a><br>(githubにページに移動します)</td>
     <td>椛沢 妃那、下川原（佐藤）英理 <br>（東京都立大学 ）</td>
+    <td>RTM技術賞<br>
+ロボットサービスイニシアチブ賞</td>
   </tr>
   <tr>
     <td>1G3-04</td>
@@ -125,18 +137,23 @@ RTミドルウエアは、ロボットを構成する様々な要素をモジュ
     <td><a href="https://github.com/Nobu19800/RTC-Agent-Tools">システム設計情報に基づく AI 駆動開発支援ツールの開発</a>(githubにページに移動します
 )</td>
     <td>宮本 信彦、安藤 慶昭 <br>（産業技術総合研究所 ）</td>
+    <td>グローバルアシスト賞<br>
+ベストサポート賞</td>
   </tr>
   <tr>
     <td></td>
     <td>12:10-13:10</td>
     <td colspan="2" style="text-align: center;">審査委員会</td>
+    <td></td>
   </tr>
   <tr>
     <td></td>
     <td>14:50-16:00</td>
     <td colspan="2" style="text-align: center;">表彰式</td>
+    <td></td>
   </tr>
 </table>
+
 
 &aname(evaluation){};
 ## 作品を評価する 

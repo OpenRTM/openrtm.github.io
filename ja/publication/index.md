@@ -8,6 +8,7 @@ RTミドルウエアに関する論文および受賞に関する情報。
 #clear
 <!--break-->
 ## 論文リスト
+- [2024年]({{ site.baseurl }}/ja/publication/2024)
 - [2019年]({{ site.baseurl }}/ja/publication/2019)※準備中です。少々お待ちください。
 - [2018年]({{ site.baseurl }}/ja/publication/2018)
 - [2017年]({{ site.baseurl }}/ja/publication/2017)

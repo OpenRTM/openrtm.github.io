@@ -762,7 +762,8 @@ manager.update_master_manager.interval: 10.0
 ```
 
 ### manager.components.preconnect
-&aname(preconnect);
+<a id="preconnect"></a>
+
 
 事前の接続生成。このオプションは、マネージャーイベントループを開始する前に作成するコネクタを指定します。
 ターゲットコンポーネントとポートは、"manager.components.precreate" オプションを使用して事前に作成されている必要があります。
@@ -780,7 +781,8 @@ dataflow_type または interface_type が指定されていない場合、"data
 ```
 
 ### manager.components.preactivation
-&aname(preactivation);
+<a id="preactivation"></a>
+
 
 以前のコンポーネントのアクティブ化。このオプションは、マネージャーのイベントループを開始する前に、事前にアクティブにするコンポーネントの名前（モジュール名）を指定します。 ターゲットコンポーネントは、あらかじめ manager.components.precreate オプションで作成しておく必要があります。
 

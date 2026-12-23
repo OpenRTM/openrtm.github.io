@@ -8,7 +8,8 @@ title: "openrtm-aist(c++版)のcmakeによるビルド手順"
 
 ## Windows + omniORB
 
-&aname(windowsomniorb);
+<a id="windowsomniorb"></a>
+
 
 以下から OpenRTM-aist のソースコードを入手してください。
 
@@ -171,7 +172,8 @@ ARM用コンパイラをインストールしていない場合は、**Visual St
 
 ## Ubuntu + omniORB
 
-&aname(ubuntuomniorb);
+<a id="ubuntuomniorb"></a>
+
 
 ```
  sudo apt install libomniorb4-dev omniidl omniorb-nameserver

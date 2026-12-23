@@ -88,7 +88,8 @@ OpenRTM-aist に付属する自動インストーラーは、パッケージの�
 <br>
 <br>
 
-&aname(openrtminstfault);
+<a id="openrtminstfault"></a>
+
 ### OpenRTM-aist のインストールに失敗する 
 古いバージョンの OpenRTM-aist が完全にアンインストールされていない場合、新しいバージョンのインストールができません。古いバージョンを一度アンインストールしてから、再度インストール作業をします。
 #### Fedora・Ubuntu・Debian 共通：
@@ -126,7 +127,8 @@ apt-getコマンドでアンインストールする。次の手順でアンイ�
 <br>
 <br>
 
-&aname(notusecd);
+<a id="notusecd"></a>
+
 ### apt-get などを使用してインストール作業を行うときに CD を要求される 
 Ubuntu、Debian などのディストリビューションで、apt-get や pkg_install_ubuntu.sh, pkg_install_debian.sh を使用してインストール作業をしていると、次のように CD を求められることがあります。
 メディア変更:~

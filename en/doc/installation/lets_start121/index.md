@@ -100,7 +100,8 @@ ConsoleInComp and ConsoleOutComp are samples demonstrating how to use DataInPort
 <br>
 
 
-&aname(openrtp_start);
+<a id="openrtp_start"></a>
+
 ## Starting OpenRTP
 - Launch it by clicking the desktop shortcut. From the Start Menu, select [OpenRTM-aist 1.2.1 x86_64] > [OpenRTP]. You can also start it by double-clicking OpenRTP from the folder opened earlier.
   - Specify any appropriate location for the workspace.

@@ -25,7 +25,8 @@ title: openrtm-aist-python-1.0.0-release
   /usr/lib/python[2.4,2.5,2.6]/site-packages/OpenRTM
 ```
 
-&aname(source);
+<a id="source"></a>
+
 ## ソースコード
 <table class="table-alt">
   <tr>
@@ -64,7 +65,8 @@ title: openrtm-aist-python-1.0.0-release
 
 <br>
 ## パッケージ
-&aname(winpkg);
+<a id="winpkg"></a>
+
 ### Windowsインストーラ (Python 2.4,2.5,2.6 共通)
 
 OpenRTM-aist-Python-1.0.0.msiを使用してOpenRTM-aist-Pythonをインストールする場合、Pythonのバージョン2.4、2.5、2.6のいずれかが必要です。
@@ -101,7 +103,8 @@ OpenRTM-aist-Python-1.0.0.msiでは、インストールされているPythonの
 </table>
 
 <br>
-&aname(linuxpkg);
+<a id="linuxpkg"></a>
+
 ### Linuxパッケージ
 Vine Linux, Fedora, Ubuntu, Debianの各ディストリビューション用のパッケージを www.openrtm.org 上のリポジトリサーバにて配布しています。
 詳細は、以下のドキュメントを参照してください。
@@ -141,7 +144,8 @@ Vine Linux, Fedora, Ubuntu, Debianの各ディストリビューション用の�
 
 
 <br>
-&aname(note);
+<a id="note"></a>
+
 ## リリースノート: 1.0.0-RELEASE
 
 RTミドルウエア：OpenRTM-aist のPython言語版最新バージョン 1.0.0 を5月7日にリリースいたしました。今回のリリースでは、2008年4月に公式な国際標準となった OMG RTC Specification version 1.0 へ正式に準拠いたしました。

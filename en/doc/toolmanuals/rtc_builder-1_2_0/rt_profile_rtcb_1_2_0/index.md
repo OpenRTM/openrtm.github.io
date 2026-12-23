@@ -839,7 +839,8 @@ If an error is found during validation, an error message like the following is d
 <div align="center"><strong>Example of an XML Validation Error</strong></div>
 <br>
 
-&aname(seiyaku);
+<a id="seiyaku"></a>
+
 ### Constraint Information Description Format
 Constraint conditions for data ports and user-defined configuration parameters are set in the following format.
 

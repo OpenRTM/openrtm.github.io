@@ -12,12 +12,14 @@ title: 概要・システム構築の流れ
 RTSystemEditor は、この OpenRTM-aist に含まれる開発ツールの１つであり、RTC をリアルタイムにグラフィカル操作する機能を持っています。また、その名前のとおり Eclipse 統合開発環境のプラグインとして作成されており、Eclipse 上にて既存のプラグインとシームレスに操作を行うことができます。
 
 
-&aname(target);
+<a id="target"></a>
+
 ### 対象
 本ドキュメントは、RTC についての基本知識を既に持っている方を対象としています。RTC の内容については、[OMG](http://www.omg.org) のドキュメントや [こちら]({{ site.baseurl }}/ja/doc/aboutopenrtm/rtmiddleware)を参照してください。
 
 
-&aname(screen);
+<a id="screen"></a>
+
 ### 画面例
 ここでは、OpenRTM-aist RT System Editor (以下 RTSystemEditor) の画面例を示します。
 
@@ -26,7 +28,8 @@ RTSystemEditor は、この OpenRTM-aist に含まれる開発ツールの１つ
 <br>
 
 
-&aname(kinou);
+<a id="kinou"></a>
+
 ### 機能概要
 RTSystemEditor は、 RTC をリアルタイムにグラフィカル操作する機能を持っています。提供される機能の一覧は以下のとおりです。
 #clear
@@ -65,7 +68,8 @@ RTSystemEditor は、 RTC をリアルタイムにグラフィカル操作する
 </table>
 
 
-&aname(kankyou);
+<a id="kankyou"></a>
+
 ### 動作環境
 RTSystemEditor の動作に必要な環境は以下のとおりです。
 

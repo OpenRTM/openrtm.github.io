@@ -132,7 +132,8 @@ msiファイルは900MB以上のサイズがあります。ダウンロードを
 <br>
 
 
-&aname(vc2013_install);
+<a id="vc2013_install"></a>
+
 #### Visual Studioのダウンロード・インストール
 
 MicrosoftのダウンロードページからVisual Studio Community 2019をダウンロードできます。
@@ -248,7 +249,8 @@ Ubuntu / Debianの場合
 
 ダウンロード方法・インストール方法については、[OpenRTM-aist(C++版)1.2系のインストール]({{ site.baseurl }}/ja/doc/installation/install_1_2/cpp_1_2)をご覧くだい。
 
-&aname(src);
+<a id="src"></a>
+
 ## ソースコード
 
 <table class="table-alt">

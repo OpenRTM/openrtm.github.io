@@ -173,7 +173,8 @@ For Fedora
 
 <!-- See [[this:/ja/node/999]] for is the more details for downloading and installation  をご覧くだい。 -->
 
-&aname(src);
+<a id="src"></a>
+
 ## Source code
 
 <table class="table-alt">

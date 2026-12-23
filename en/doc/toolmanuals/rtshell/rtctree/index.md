@@ -359,8 +359,8 @@ rtctree follows the standard Python style. Refer to [PEP8](http://www.python.org
 
 The most important point is that private internal API functions begin with an underscore ("_"). Functions that begin with an underscore should not be accessed from outside the class. If they are used, undefined behavior may occur. Use only functions that do not begin with an underscore and that have docstrings.
 
-&aname(repo);
-<a name="repo">
+<a id="repo"></a>
+
 ## Repository
 
 The latest source is available in the [Git repository on github](http://github.com/gbiggs/rtctree). You can download it by clicking "Download source". You can also use "git clone". If you want to send patches, this method is recommended.

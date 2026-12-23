@@ -101,7 +101,8 @@ We have confirmed cases where nested environment variables are not expanded recu
 
 This section explains how to verify the connection operation between two RTCs using the RTSystemEditor feature of OpenRTP.
 
-&aname(openrtp_start);
+<a id="openrtp_start"></a>
+
 
 ### Starting OpenRTP
 

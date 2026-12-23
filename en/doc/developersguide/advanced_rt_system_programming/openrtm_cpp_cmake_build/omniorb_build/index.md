@@ -5,11 +5,11 @@ title: "building omniorb"
 <!-- Title: omniORBのビルド -->
 #contents
 
-## Windows
+## Windows {#windows}
 
 ### Building omniORB
 
-&aname(windows);
+
 
 Python and Cygwin must be installed before building.
 
@@ -87,7 +87,8 @@ make export
 
 ### Setting Environment Variables
 
-&aname(windows_env);
+<a id="windows_env"></a>
+
 
 To verify the operation of **omniORB** and **omniORBpy**, you must configure the **PATH** and **PYTHONPATH** environment variables.
 
@@ -97,11 +98,11 @@ set PATH=%omniORB_DIR%\bin\x86_win32;%PATH%
 set PYTHONPATH=%omniORB_DIR%\lib\x86_win32;%omniORB_DIR%\lib\python;%PYTHONPATH%
 ```
 
-## Ubuntu
+## Ubuntu {#ubuntu}
 
 ### Building omniORB
 
-&aname(ubuntu);
+
 
 If you want to use the **sslTp** and **httpTp** features, OpenSSL must be installed.
 
@@ -136,7 +137,8 @@ make install
 
 ### Setting Environment Variables
 
-&aname(ubuntu_env);
+<a id="ubuntu_env"></a>
+
 
 To verify the operation of **omniORB** and **omniORBpy**, you must configure the **PATH**, **LD_LIBRARY_PATH**, and **PYTHONPATH** environment variables.
 

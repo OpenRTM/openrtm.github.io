@@ -160,7 +160,8 @@ GUI ツールを使って設定することができます。使い方は下記�
 - [http://openrtm.org/openrtm/ja/content/vc_version_changer]({{ site.baseurl }}/ja/content/vc_version_changer)
 
 
-&aname(vc2013_install);
+<a id="vc2013_install"></a>
+
 #### Visual Studio のダウンロード・インストール
 
 サポートしている Visual Studio は2015 までで、<span style="color:red;">Visual Studio 2017 はサポートしておりません。</span>;
@@ -308,7 +309,8 @@ Fedora　の場合
 
 ダウンロード方法・インストール方法については、[こちら(C++)]({{ site.baseurl }}/ja/doc/installation/install_1_1/cpp_1_1) をご覧くだい。
 
-&aname(src);
+<a id="src"></a>
+
 ## ソースコード
 
 <table class="table-alt">

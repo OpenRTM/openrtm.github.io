@@ -6,7 +6,8 @@ title: training
 <div align="right"><a href="training.png"><img src="training.png" width="15%;" align="right"></a></div>
 We often conduct half- or full-day tutorials on the use of OpenRTM-aist and the RT-Middleware toolchain. Participants learn how to use the tools to construct component-based software using a hands-on approach. Participants work with real hardware, such as cameras and LEGO MindStorms robots. We conduct these tutorials, as well as lectures, at conferences and on invitation to universities, research institutes and companies. For more details, contact [Dr Ando](mailto:n-ando@aist.go.jp).
 
-&aname(training);
+<a id="training"></a>
+
 
 
 <!-- ''現在のところ予定されている講習会はありません。'' -->
@@ -24,7 +25,8 @@ We make announcements about up-coming tutorials and informational posts about ne
 
 
 
-&aname(past-training);
+<a id="past-training"></a>
+
 
 ## Past training sessions (Japanese)
 

@@ -193,7 +193,8 @@ This makes it possible to communicate between components using this data type.
 <!-- **入出力ポートのデータ型の選択  -->
 <!-- **ConsoleOut でコールバックが必要な訳は？ -->
 
-&aname(errorjavaJDK);
+<a id="errorjavaJDK"></a>
+
 ### A new Java project cannot be created as JDK6 (1.6) compliant
 When trying to create a Java project as a new project, a dialog like the following may be displayed, and JDK compliance may not be selectable.
 <br>
@@ -242,7 +243,8 @@ For projects that use RTCBuilder to create RT components in Java, the JRE (Java 
 <br>
 
 
-&aname(Antbuild);
+<a id="Antbuild"></a>
+
 ### How can I set a classpath to an arbitrary folder and perform an Ant build?
 OpenRTM-aist (Java version) establishes coordination between code generation in RTCBuilder and build execution with Ant by setting the base path (path up to the parent folder) to the "jar" folder, where the OpenRTM-aist (Java version) library "OpenRTM-aist-X.X.X.jar" (X.X.X is the version) exists, in the environment variable RTM_JAVA_ROOT, and using it for classpath settings. Therefore, RTM_JAVA_ROOT must always hold the path (base path) to the OpenRTM-aist (Java version) library folder. However, RTM_JAVA_ROOT originally points to the installation location of OpenRTM-aist (Java version), so as a result, the OpenRTM-aist (Java version) library and other components (documents, samples, and utility tools) must always maintain that folder structure.
 <br>
@@ -295,7 +297,8 @@ The environment variable RTM_JAVA_ROOT must always be set (however, it may be a 
 <br>
 
 
-&aname(Antbuilderror);
+<a id="Antbuilderror"></a>
+
 ### An exception is displayed when building from the command line using Ant with Java
 When running Ant with Java, an exception like the following may be displayed.
 

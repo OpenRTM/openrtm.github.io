@@ -366,7 +366,8 @@ Participants are requested to prepare the following deliverables and present the
 
 ## Development Results
 
-&aname(summercamp2024_group1);
+<a id="summercamp2024_group1"></a>
+
 ### Group 1
 - **Theme**: Pet Robot “PonPon” – Welcome Home, Master! (＞ω＜)
   - [Project Page](/ja/project/summercamp20251)(No corresponding English project page available.)(no_page)
@@ -387,7 +388,8 @@ Participants are requested to prepare the following deliverables and present the
 
 <iframe width="560" height="315" src="https://www.youtube.com/embed/wWuxPTDONbw" frameborder="0" allowfullscreen></iframe>
 
-&aname(summercamp2024_group2);
+<a id="summercamp2024_group2"></a>
+
 ### Group 2
 - **Theme**: Heterogeneous Hardware Teleoperable Dual-Arm System
   - [Project Page](/ja/project/summercamp20252)(No corresponding English project page available.)(no_page)
@@ -404,7 +406,8 @@ Participants are requested to prepare the following deliverables and present the
 <iframe width="560" height="315" src="https://www.youtube.com/embed/JdK0fUOvMwY" frameborder="0" allowfullscreen></iframe>
 
 
-&aname(summercamp2024_group3);
+<a id="summercamp2024_group3"></a>
+
 ### Group 3
 - **Theme**: Voice-Driven Manipulation System
   - [Project Page](/ja/project/summercamp20253)(No corresponding English project page available.)(no_page)

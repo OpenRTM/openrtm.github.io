@@ -8,7 +8,8 @@ title: "building openrtm-aist (c++ version) with cmake"
 
 ## Windows + omniORB
 
-&aname(windowsomniorb);
+<a id="windowsomniorb"></a>
+
 
 Obtain the OpenRTM-aist source code from the following repository.
 
@@ -159,7 +160,8 @@ If you have not installed the ARM compiler, launch **Visual Studio Installer** a
 
 ## Ubuntu + omniORB
 
-&aname(ubuntuomniorb);
+<a id="ubuntuomniorb"></a>
+
 
 ```sh
 sudo apt install libomniorb4-dev omniidl omniorb-nameserver

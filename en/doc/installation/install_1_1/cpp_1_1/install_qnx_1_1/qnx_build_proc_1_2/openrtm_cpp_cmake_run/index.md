@@ -31,7 +31,8 @@ title: "openrtm-aistのビルド、動作確認手順"
 ```
 
 ### OpenRTM-aist-Pythonのビルド、インストール
-&aname(pythoninstall);
+<a id="pythoninstall"></a>
+
 
 まずは環境変数**PATH**と**PYTHONPATH**を設定します。
 
@@ -105,7 +106,8 @@ OpenRTM-aist-Python、rtshell、rtctree、rtsprofileはTAOには対応してい�
 
 ## Windows共通
 ### 環境変数の設定
-&aname(windows_env);
+<a id="windows_env"></a>
+
 OpenRTM-aist C++のRTC等を実行するためには環境変数%PATH%を設定する必要があります。
 
 ```
@@ -289,7 +291,8 @@ OpenRTM-aist-Python、rtshell、rtctree、rtsprofileはTAOには対応してい�
 
 ## Ubuntu共通
 ### 環境変数の設定
-&aname(ubuntu_env);
+<a id="ubuntu_env"></a>
+
 OpenRTM-aist C++のRTC等を実行するためには環境変数**PATH**、**LD_LIBRARY_PATH**を設定する必要があります。
 
 ```

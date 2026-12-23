@@ -251,4 +251,4 @@ G-ROBOT & Choreonoidコースでは以下の内容を実施しました。
 <div align="center"><a href="130522-07.JPG"><img src="130522-07.JPG" width="60%;"></a></div>
 <br>
 
-&aname(comment);
+<a id="comment"></a>

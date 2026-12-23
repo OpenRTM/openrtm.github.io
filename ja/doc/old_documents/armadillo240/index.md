@@ -358,7 +358,9 @@ USBメモリーの準備を終えると、USBメモリーは下のようなデ�
 </table>
        　　　　　　　 +- rtc.conf
 
-### Armadillo240 で実行ファイルを起動&aname(start240);
+<a id="start240"></a>
+
+### Armadillo240 で実行ファイルを起動
 
 USBメモリーのマウント設定、ライブラリ PATH の設定を変更し、実行ファイルを動かします。
 PC  とArmadillo をシリアルケーブルで接続し、Armadillo上 の Linux のシリアルコンソールからログインすることで Armadillo上 の Linux を操作することができます。

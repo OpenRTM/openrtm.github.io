@@ -490,7 +490,8 @@ IT分野の勉強会で一般に「もくもく会」（集まって個人個人
 
 ## 開発成果
 
-&aname(summercamp2021_group1);
+<a id="summercamp2021_group1"></a>
+
 ### 名城大グループ
 
 - **課題**:
@@ -514,7 +515,8 @@ IT分野の勉強会で一般に「もくもく会」（集まって個人個人
 <!-- [video:http://www.youtube.com/watch?v=VrnbVrzSNoc width:560] -->
 <!-- </nowiki> -->
 
-&aname(summercamp2021_group2);
+<a id="summercamp2021_group2"></a>
+
 ### 芝浦工業大グループ
 
 - **課題**: 
@@ -539,7 +541,8 @@ IT分野の勉強会で一般に「もくもく会」（集まって個人個人
 <!-- [video:http://www.youtube.com/watch?v=cPDBLhtpQtk width:560] -->
 <!-- </nowiki> -->
 
-&aname(summercamp2020_group3);
+<a id="summercamp2020_group3"></a>
+
 ### 東京都立大グループ
 
 - **課題**: 

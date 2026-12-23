@@ -144,7 +144,8 @@ Ubuntu/Debianの場合
 OpenRTM-aist-Java-1.2.2の動作および開発には以下のJDKが必要です。
 - JDK8(1.8): [JDK8のインストール]({{ site.baseurl }}/ja/doc/installation/common/install_jdk8)
 
-&aname(src);
+<a id="src"></a>
+
 ## ソースコード
 
 <table class="table-alt">

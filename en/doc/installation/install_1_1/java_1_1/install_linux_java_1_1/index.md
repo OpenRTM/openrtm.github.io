@@ -18,7 +18,9 @@ title: linuxへのインストール
 <!-- 参考： -->
 <!-- -[[''FAQ:'' Q. RtcLink 上で RTC のポートが表示されない（Java版） :RtcLink.#RtcLinkport]] -->
 
-### 動作条件 &aname(jyouken);
+<a id="jyouken"></a>
+
+### 動作条件
 OpenJDK7 または oracleJDK7
 <!-- -[[Java Development Kit 7.0(JDK 7):http://www.oracle.com/technetwork/java/javase/downloads/jdk7-downloads-1880260.html]] -->
 <!-- &color(red){※ Java1.4１では動作しません。}; -->
@@ -32,7 +34,8 @@ OpenJDK7 または oracleJDK7
 <!-- 本ページではこれらを以下で順に説明するとともに、[[インストール後の動作確認の方法 >#checkinst]]や[[RTCのサンプルコンポーネントの紹介 :/node/304#samplecomponent]]をしています。 -->
 
 
-&aname(instjava);
+<a id="instjava"></a>
+
 ### Java のインストール 
 OpenRTM-aist-Java は、JDK7 上で動作します。oracle の対象プラットフォーム用 JDK については下記サイトなどを参考にしてください。
 - [Java SE Development Kit 7u75 ダウンロードトップ ](http://www.oracle.com/technetwork/java/javase/downloads/jdk7-downloads-1880260.html)
@@ -73,7 +76,8 @@ OpenRTM-aist-Java は、JDK7 上で動作します。oracle の対象プラッ�
 
 
 
-&aname(instrtm);
+<a id="instrtm"></a>
+
 ### zipファイルのダウンロードと解凍 
 [こちら ](/en/content/openrtm-aist-java-110-release#winpkg)から「 jar ファイルおよびサンプル」をダウンロードし、zip ファイルを任意の場所に解凍します。
 解凍先は任意でかまいませんが、ディレクトリー構造は変更しないでください**※**。
@@ -87,7 +91,8 @@ OpenRTM-aist-Java は、JDK7 上で動作します。oracle の対象プラッ�
 　→ [**FAQ:** Q. 任意のフォルダーにクラスパスを設定して Ant ビルドを行う方法は？ ]({{ site.baseurl }}/en/doc/casestudy/rtc_development/about_rtc_creation#Antbuild)
 
 
-&aname(hensu);
+<a id="hensu"></a>
+
 ## 環境変数の設定 
 環境変数の設定を行います。
 ログインシェルが bash の場合は .bashrc を、csh の場合は .cshrc を…など適宜設定ファイルを選択し、次のような設定を記述しておきます。

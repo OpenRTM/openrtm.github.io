@@ -157,7 +157,8 @@ Ubuntu16.04の場合
 
 ダウンロード方法・インストール方法については、[OpenRTM-aist(Python版)1.2系のインストール]({{ site.baseurl }}/ja/doc/installation/install_1_2/python_1_2)をご覧くだい。
 
-&aname(src);
+<a id="src"></a>
+
 ## ソースコード
 
 <table class="table-alt">

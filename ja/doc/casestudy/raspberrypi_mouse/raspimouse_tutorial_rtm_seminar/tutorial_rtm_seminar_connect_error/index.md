@@ -21,7 +21,8 @@ title: ポートの接続に失敗した場合の対処方法
 <div align="center"><a href="iorkakunin3.png"><img src="iorkakunin3.png" width="60%;"></a></div>
 
 ### ファイアーウォールで通信が遮断されることが原因の場合
-&aname(firewall);
+<a id="firewall"></a>
+
 
 Windowsファイアウォールの場合はファイアウォールの場合はファイアウォールを無効にするか、RobotController.exeの通信を許可するように設定する必要があります。
 

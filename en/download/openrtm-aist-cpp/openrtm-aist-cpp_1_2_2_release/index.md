@@ -159,7 +159,8 @@ Ubuntu / Debian
 
 Please see [Let's start OpenRTM-aist in 10 minutes!]({{ site.baseurl }}/en/doc/installation/lets_start/) for download method and installation method.
 
-&aname(src);
+<a id="src"></a>
+
 ## Source code
 
 <table class="table-alt">

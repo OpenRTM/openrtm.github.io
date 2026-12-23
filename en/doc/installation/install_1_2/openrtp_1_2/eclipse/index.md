@@ -31,7 +31,8 @@ Eclipseの特徴として、
 
 RTCBuilderとRTSystemEditorを利用するにはEclipseをインストールする必要があります。
 
-&aname(eclipse_install);
+<a id="eclipse_install"></a>
+
 ## Eclipseのインストール
 [OpenRTM-aistのインストーラー](../installer_install)でインストールするか、もしくはPleiades All in One Eclipseをインストールしてください。
 
@@ -45,7 +46,8 @@ RTCBuilderとRTSystemEditorを利用するにはEclipseをインストールす�
 
 Pleiades All in One EclipseにはLinux版はないため、[eclipse.org](https://www.eclipse.org/downloads/)からeclipseのインストーラーを入手してインストール、日本語化、プラグインの導入を行ってください。
 
-&aname(jdk_install);
+<a id="jdk_install"></a>
+
 ## JDK(Java Development Kit)のインストール
 RTC Builder、RT System Editorを使用するためにはJDK8が必要です(JDK11などの新しいバージョンでは動作しません)。下記リンクを参照してインストールしてください。
 - [JDK8のインストール]({{ site.baseurl }}/en/doc/installation/common/install_jdk8)

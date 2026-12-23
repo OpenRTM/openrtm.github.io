@@ -112,7 +112,8 @@ PC側の ConsoleIn コンポーネントのウインドウから適当な数字�
 <div align="center"><a href="consoleout_window.png"><img src="consoleout_window.png" width="70%;"></a></div>
 <div align="center"><strong>ConsoleOut (Raspberry Pi) 側の表示</strong></div>
 
-&aname(trouble);
+<a id="trouble"></a>
+
 
 ### トラブルシューティング
 

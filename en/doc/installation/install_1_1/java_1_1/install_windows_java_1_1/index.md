@@ -76,7 +76,8 @@ OpenRTM-aist-Java-1.1.2の動作には JDK8 を推奨しています。<br>
 手順については、[OpenRTM-aistを10分で始めよう！]({{ site.baseurl }}/en/doc/installation/install_1_1/cpp_1_1/install_windows_1_1/quick_start_1_1_2/) のページをご覧ください。
 
 <br>
-&aname(javazip);
+<a id="javazip"></a>
+
 <!-- *** zipファイルからのインストール -->
 <!--  -->
 <!-- Zipファイルのダウンロードと解凍を行います。&br; -->

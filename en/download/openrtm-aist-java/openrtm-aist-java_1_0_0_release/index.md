@@ -46,7 +46,9 @@ OpenRTM-aist-Java-1.0.0 needs this JDK for development and movement.
 Install this JDK.
 - [JDK5.0: Java SE Development Kit Web Site](http://java.sun.com/javase/downloads/index_jdk5.jsp)
 
-### Release Note: Java-1.0.0-RELEASE&aname(note);
+<a id="note"></a>
+
+### Release Note: Java-1.0.0-RELEASE
 - [OpenRTM-aist-Java-1.0.0-RELESE.tar.gz](https://packages.openrtm.org/pub/OpenRTM-aist/java/1.0.0/OpenRTM-aist-Java-1.0.0-RELEASE.tar.gz) -- 2010.05.11release 
   - Compliant with the OMG RTC specification version 1.0.
   - New data port has been introduced. 

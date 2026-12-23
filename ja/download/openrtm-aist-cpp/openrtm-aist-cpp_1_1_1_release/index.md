@@ -10,7 +10,8 @@ title: openrtm-aist c++ 1.1.1-release
 
 - <span style="color:red;">1.0.0 で作成したコンポーネントと 1.1.1 で作成したコンポーネントには互換性はありますが、ポートの接続方法が若干変更されたため、ツール (RTSystemEditor) は 1.1.0 のものを使用してください。</span>;
 
-&aname(src);
+<a id="src"></a>
+
 ## ソースコード
 
 <table class="table-alt">

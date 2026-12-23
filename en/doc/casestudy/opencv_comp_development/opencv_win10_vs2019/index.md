@@ -69,7 +69,9 @@ void flip(const Mat& src, Mat& dst, int flipMode)
   </tr>
 </table>
 
-### Component Specifications &aname(flip_info);
+<a id="flip_info"></a>
+
+### Component Specifications
 
 We will call the component being created the **Flip Component**.
 

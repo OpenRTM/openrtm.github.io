@@ -230,7 +230,8 @@ Ubuntu 18.04、18.10の場合は以下のコマンドでjava8に切り替えま�
 <!-- - [[LEGO Mindstorms EV3 活用事例:/ja/casestudy/lego_mindstorm_ev3]] -->
 
 
-&aname(entry);
+<a id="entry"></a>
+
 ## 講習会申し込み方法
 
 connpassから参加申し込みを行ってください。

@@ -533,7 +533,8 @@ RTMに興味を持っている方々に，サマーキャンプへの参加を�
 
 ## 開発成果
 
-&aname(summercamp2015_group1);
+<a id="summercamp2015_group1"></a>
+
 ### グループ１
 
 - **課題**: 拭き掃除ロボット
@@ -556,7 +557,8 @@ RTMに興味を持っている方々に，サマーキャンプへの参加を�
 <iframe width="560" height="315" src="https://www.youtube.com/embed/CyXdoZ2LJew" frameborder="0" allowfullscreen></iframe>
 
 
-&aname(summercamp2015_group2);
+<a id="summercamp2015_group2"></a>
+
 ### グループ２
 
 - **課題**: パスタ巻きロボット
@@ -579,7 +581,8 @@ RTMに興味を持っている方々に，サマーキャンプへの参加を�
 <iframe width="560" height="315" src="https://www.youtube.com/embed/9X7pO37Wf-I" frameborder="0" allowfullscreen></iframe>
 
 
-&aname(summercamp2015_group3);
+<a id="summercamp2015_group3"></a>
+
 ### グループ３
 
 - **課題**: Ball Chaser
@@ -601,7 +604,8 @@ RTMに興味を持っている方々に，サマーキャンプへの参加を�
 <iframe width="560" height="315" src="https://www.youtube.com/embed/DViLDkycyFA" frameborder="0" allowfullscreen></iframe>
 
 
-&aname(summercamp2015_group4);
+<a id="summercamp2015_group4"></a>
+
 ### グループ４
 
 - **課題**: 配送ロボット
@@ -623,7 +627,8 @@ RTMに興味を持っている方々に，サマーキャンプへの参加を�
 <iframe width="560" height="315" src="https://www.youtube.com/embed/VdQsEzK8k_U" frameborder="0" allowfullscreen></iframe>
 
 
-&aname(summercamp2015_group5);
+<a id="summercamp2015_group5"></a>
+
 ### グループ５
 
 - **課題**: SEED用遠隔操作システム

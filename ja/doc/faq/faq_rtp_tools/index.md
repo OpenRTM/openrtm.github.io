@@ -106,8 +106,8 @@ OpenRTM-aist インストール後に PCを再起動していないと現象が�
 <br>
 <br>
 
-## Eclipse
-&aname(eclipse);
+## Eclipse {#eclipse}
+
 ### Eclipse の起動方法
 - Windows系システムの場合 
   - Eclipse のインストールフォルダーから eclipse.exe をさがし、そのアイコンをダブルクリックします。
@@ -129,7 +129,8 @@ OpenRTM-aist インストール後に PCを再起動していないと現象が�
 <br>
 <br>
 
-&aname(rtclinksunjava);
+<a id="rtclinksunjava"></a>
+
 ### UNIX 系環境で簡易に Oracle の Java(JRE) を Eclipse に適用する方法
 UNIX系の環境では、Java をインストールしようとすると GCJ (The GNU Compiler for Java ) がインストールされてしまうということが多いようです（多くのLinuxディストリビューションが該当しています）。Eclipse tools は Oracle の JRE1.6 以上でないと不具合が発生してしまいます。**とりあえず「Eclipse だけで Oracle の Java を使用したい」場合**は次のようにしてください。~
 JDK を入手し、それを実行してできた jre ディレクトリーを Eclipse インストールディレクトリーへコピーしてご使用ください。

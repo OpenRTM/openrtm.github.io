@@ -145,5 +145,6 @@ title: rtミドルウェア強化月間(第4弾)：早稲田大学・rtミドル
 <div align="center"><a href="130724-05.jpg"><img src="130724-05.jpg" width="60%;"></a></div>
 <br>
 
-&aname(comment);
+<a id="comment"></a>
+
 <!-- -------jp page!!------- -->

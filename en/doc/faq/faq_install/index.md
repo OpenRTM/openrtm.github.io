@@ -88,7 +88,8 @@ In the former case, try running the automatic installer again at a different tim
 <br>
 <br>
 
-&aname(openrtminstfault);
+<a id="openrtminstfault"></a>
+
 ### OpenRTM-aist installation fails 
 If an old version of OpenRTM-aist has not been completely uninstalled, a new version cannot be installed. Uninstall the old version once, and then perform the installation again.
 #### Common to Fedora, Ubuntu, and Debian:
@@ -126,7 +127,8 @@ Uninstall using the apt-get command. Perform the uninstall using the following p
 <br>
 <br>
 
-&aname(notusecd);
+<a id="notusecd"></a>
+
 ### A CD is requested when performing installation using apt-get or similar 
 In distributions such as Ubuntu and Debian, when performing installation using apt-get, pkg_install_ubuntu.sh, or pkg_install_debian.sh, you may be asked for a CD as follows.
 Media change:~

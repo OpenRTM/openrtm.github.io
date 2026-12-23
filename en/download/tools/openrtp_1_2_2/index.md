@@ -7,8 +7,8 @@ title: openrtp 1.2.2
 #contents(5)
 
 
-&aname(package);
-## Package
+
+## Package {#package}
 
 Version 1.2.1 is based on Eclipse-4.7.3.
 
@@ -98,7 +98,8 @@ The msi file is 800MB in size. Use a high-speed line (50Mbps or more) to downloa
 For installation, [Start OpenRTM-aist in 10 minutes!](/ja/doc/installation/lets_start) page for instructions. <br>
 
 
-&aname(dl_allinone_linux);
+<a id="dl_allinone_linux"></a>
+
 ### Linux package
 
 We currently offer packages in the following distribution versions: <br>
@@ -139,7 +140,8 @@ The following JDK is required for the operation of OpenRTP-1.2.2.
 - JDK8 (1.8): [Install JDK8]({{ site.baseurl }}/en/doc/installation/common/install_jdk8)
 
 ### How to start OpenRTP
-&aname(dl_allinone_win);
+<a id="dl_allinone_win"></a>
+
 
 #### Start on Windows
 

@@ -848,7 +848,8 @@ Verify that you can control the **[Raspberry Pi Mouse]** in the simulator by adj
 
 ## Verifying Operation on the Actual Robot
 
-&aname(realrobot);
+<a id="realrobot"></a>
+
 
 If an actual Raspberry Pi Mouse is available during the seminar, you can also verify operation on the real robot.
 
@@ -884,7 +885,8 @@ Turning on the inner power switch starts the Raspberry Pi.
 
 #### Powering Off
 
-&aname(shutdown);
+<a id="shutdown"></a>
+
 
 When shutting down the Raspberry Pi, do not turn it off directly using the power switch.
 

@@ -7,7 +7,8 @@ title: system editor (rtc display / drawing editing)
 
 This section explains operations for displaying RTCs and editing RTC drawings.
 
-&aname(RTCcolor);
+<a id="RTCcolor"></a>
+
 ### RTC Display
 RTCs placed in the System Editor are displayed as rectangles, and ports are displayed around those rectangles. Each state is also represented by color.
 <br>

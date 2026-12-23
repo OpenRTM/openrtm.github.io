@@ -495,7 +495,8 @@ RTMのスペシャリストの方々が何人もサポートについて下さ�
 
 ## 開発成果
 
-&aname(summercamp2016_group1);
+<a id="summercamp2016_group1"></a>
+
 ### グループ１
 
 - **課題**: OpenRTMへのPub/Sub型メッセージ通信の実装
@@ -516,7 +517,8 @@ RTMのスペシャリストの方々が何人もサポートについて下さ�
 
 
 
-&aname(summercamp2016_group2);
+<a id="summercamp2016_group2"></a>
+
 ### グループ２
 
 - **課題**: G-SURFER on Kobuki
@@ -544,7 +546,8 @@ RTMのスペシャリストの方々が何人もサポートについて下さ�
 
 
 
-&aname(summercamp2016_group3);
+<a id="summercamp2016_group3"></a>
+
 ### グループ３
 
 - **課題**: かき混ぜロボット
@@ -564,7 +567,8 @@ RTMのスペシャリストの方々が何人もサポートについて下さ�
 
 
 
-&aname(summercamp2016_group4);
+<a id="summercamp2016_group4"></a>
+
 ### グループ４
 
 - **課題**: ロボットで福笑い！
@@ -587,7 +591,8 @@ RTMのスペシャリストの方々が何人もサポートについて下さ�
 
 
 
-&aname(summercamp2016_group5);
+<a id="summercamp2016_group5"></a>
+
 ### グループ５
 
 - **課題**: ひとりでもだるまさんが転んだ

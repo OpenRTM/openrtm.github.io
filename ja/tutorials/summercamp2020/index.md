@@ -491,7 +491,8 @@ IT分野の勉強会で一般に「もくもく会」（集まって個人個人
 
 ## 開発成果
 
-&aname(summercamp2020_group1);
+<a id="summercamp2020_group1"></a>
+
 ### グループ1
 
 - **課題**:ジェンガを行うロボット
@@ -509,7 +510,8 @@ IT分野の勉強会で一般に「もくもく会」（集まって個人個人
 <iframe width="560" height="315" src="https://www.youtube.com/embed/VrnbVrzSNoc" frameborder="0" allowfullscreen></iframe>
 
 
-&aname(summercamp2020_group2);
+<a id="summercamp2020_group2"></a>
+
 ### グループ2
 
 - **課題**: お宝探しゲーム
@@ -532,7 +534,8 @@ IT分野の勉強会で一般に「もくもく会」（集まって個人個人
 <!-- [video:http://www.youtube.com/watch?v=cPDBLhtpQtk width:560] -->
 <!-- </nowiki> -->
 
-&aname(summercamp2020_group3);
+<a id="summercamp2020_group3"></a>
+
 ### グループ3
 
 - **課題**: ロボットPK対決
@@ -555,7 +558,8 @@ IT分野の勉強会で一般に「もくもく会」（集まって個人個人
 <!-- [video:http://www.youtube.com/watch?v=cPDBLhtpQtk width:560] -->
 <!-- </nowiki> -->
 
-&aname(summercamp2020_group4);
+<a id="summercamp2020_group4"></a>
+
 ### グループ4
 
 - **課題**: FALCONを用いたRaspberryPi Mouseの遠隔制御

@@ -150,4 +150,4 @@ title: rtミドルウェア強化月間(第1弾)：中央大学・rtミドルウ
 <div align="center"><a href="130710-05.jpg"><img src="130710-05.jpg" width="60%;"></a></div>
 <br>
 
-&aname(comment);
+<a id="comment"></a>

@@ -62,4 +62,4 @@ The example directory contains the following samples.
 - spin.py: Moves the motors on PortB and PortC to make it spin.
 - test_sensors.py: Displays the values of all sensors.
 
-When running these tests, they must be executed with the motors, sensors, and other devices used by each sample connected. &aname(miyamoto);
+When running these tests, they must be executed with the motors, sensors, and other devices used by each sample connected. <a id="miyamoto"></a>

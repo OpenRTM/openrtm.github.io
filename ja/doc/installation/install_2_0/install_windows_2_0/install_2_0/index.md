@@ -72,7 +72,8 @@ OpenRTM-aistでは、RTCBuilderでRTCの設計時に様々な設計情報を記�
     - [OpenRTM-aistを10分で始めよう！・OpenRTM-aistのダウンロード]({{ site.baseurl }}/ja/doc/installation/lets_start#toc2) 
 
 
-&aname(Graphviz);
+<a id="Graphviz"></a>
+
 - [Graphviz](https://graphviz.gitlab.io/download/)
   - [windows_10_cmake_Release_graphviz-install-11.0.0-win64.exe](https://gitlab.com/api/v4/projects/4207231/packages/generic/graphviz-releases/11.0.0/windows_10_cmake_Release_graphviz-install-11.0.0-win64.exe)
 

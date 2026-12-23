@@ -178,7 +178,8 @@ CMake実行時に**FASTRTPS_ENABLE**のオプションをONにします。
 
 
 ## 起動時のオプション
-&aname(runoption);
+<a id="runoption"></a>
+
 rtc.confでOpenRTM-aistのマネージャ起動時に以下のオプションを設定可能です。
 ※開発中のOpenRTM-aistでは使用可能ですが、リリースしたバージョンでは未実装の場合があります。
 
@@ -254,7 +255,8 @@ rtc.confでOpenRTM-aistのマネージャ起動時に以下のオプションを
 
 
 ## 接続時のオプション
-&aname(connectoption);
+<a id="connectoption"></a>
+
 データポート接続時のコネクタプロファイルに設定できるオプションは以下の通りです。
 
 <table class="table-alt">

@@ -480,7 +480,8 @@ title: rtミドルウェアサマーキャンプ2018
 
 ## 開発成果
 
-&aname(summercamp2018_group1);
+<a id="summercamp2018_group1"></a>
+
 ### グループ1
 
 - **課題**: モバイルロボットゲームパック
@@ -498,7 +499,8 @@ title: rtミドルウェアサマーキャンプ2018
 <iframe width="560" height="315" src="https://www.youtube.com/embed/FWxefLb69HU" frameborder="0" allowfullscreen></iframe>
 
 
-&aname(summercamp2018_group2);
+<a id="summercamp2018_group2"></a>
+
 ### グループ2
 
 - **課題**:NAOの大冒険
@@ -516,7 +518,8 @@ title: rtミドルウェアサマーキャンプ2018
 <iframe width="560" height="315" src="https://www.youtube.com/embed/RtAw4KkpQPo" frameborder="0" allowfullscreen></iframe>
 
 
-&aname(summercamp2018_group3);
+<a id="summercamp2018_group3"></a>
+
 ### グループ3
 - **課題**:じゃんけんロボットシステム
   - [プロジェクトページ](/ja/project/SummerCamp2018_group3)（Projectページはリンク切れです）(no_link)
@@ -533,7 +536,8 @@ title: rtミドルウェアサマーキャンプ2018
 
 
 
-&aname(summercamp2018_group4);
+<a id="summercamp2018_group4"></a>
+
 ### グループ4
 - **課題**:T型自律走行ロボット
   - [プロジェクトページ](/ja/project/SummerCamp2018_group4)（Projectページはリンク切れです）(no_link)

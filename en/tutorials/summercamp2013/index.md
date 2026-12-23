@@ -655,5 +655,6 @@ Windows上でrtshellを動かすためには，下記のソフトも必要にな
 <div align="center"><a href="201307camp-10.jpg"><img src="201307camp-10.jpg" width="60%;"></a></div>
 <br>
 
-&aname(comment);
+<a id="comment"></a>
+
 <!-- -------jp page!!------- -->

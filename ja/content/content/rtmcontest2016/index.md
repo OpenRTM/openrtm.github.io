@@ -34,7 +34,8 @@ title: rtミドルウェアコンテスト2016
 <!-- -成果発表会を盛況に開催することができました。審査結果は[[プログラム>#program]]をご覧下さい。(2015.12.14) -->
 
 <!-- ------------------------------------------------------------- -->
-&aname(overview){};
+<a id="overview"></a>
+
 ## 開催案内 
 
 ### 趣旨
@@ -79,7 +80,8 @@ RTミドルウエアは、ロボットを構成する様々な要素をモジュ
 - 審査委員長　：安藤慶昭（国立研究開発法人 産業技術総合研究所）
 - 広報委員長　：原功（国立研究開発法人 産業技術総合研究所）
 
-&aname(program){};
+<a id="program"></a>
+
 ## プログラム
 
 <table class="table-alt">
@@ -213,7 +215,8 @@ RTミドルウエアは、ロボットを構成する様々な要素をモジュ
 <!-- (https://docs.google.com/forms/d/1d_DpPRkWQEHxkp8T3BqXdMro3E6KH6Z5OYgGE9VLUug/viewform)-->
 
 
-&aname(award){};
+<a id="award"></a>
+
 ## 表彰 
 
 ロボット技術の蓄積と共有を促進することを狙って、優れた開発成果を表彰いたします。 
@@ -296,7 +299,8 @@ SI2016の申込方法、申込および原稿〆切および具体的な開催�
 
 
 
-&aname(pastwork){};
+<a id="pastwork"></a>
+
 ## 過去のコンテスト情報 
 
 - [RTミドルウエアコンテスト2007](../rtmcontest2007/)
@@ -327,7 +331,8 @@ SI2016の申込方法、申込および原稿〆切および具体的な開催�
   - （[応募作品]()(no_link)）
 <!-- （[応募作品](http://www.openrtm.org/openrtm/contests/2015)（Projectページはリンク切れです））-->
 
-&aname(registration){};
+<a id="registration"></a>
+
 ## コンテスト作品のwebへの登録方法 
 
 ### プロジェクトページへの作品登録
@@ -358,7 +363,8 @@ SI2016の申込方法、申込および原稿〆切および具体的な開催�
 
 
 
-&aname(contact){};
+<a id="contact"></a>
+
 ## お問い合わせ 
 
 まず、[コンテストのFAQ]({{ site.baseurl }}/ja/content/content/rtmcontest_faq)を確認いただき、問い合わせ内容に応じて下記に連絡ください。<br>

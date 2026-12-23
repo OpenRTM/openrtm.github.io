@@ -126,7 +126,8 @@ $ sudo dpkg -i imageprocessing-1.1.0.deb
 %}
 
 
-&aname(entry);
+<a id="entry"></a>
+
 <!-- **講習会申し込みフォーム -->
 
 <!-- 以下のフォームから講習会へお申し込みください。 -->

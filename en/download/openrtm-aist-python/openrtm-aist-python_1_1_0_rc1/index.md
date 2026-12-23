@@ -24,7 +24,9 @@ If you already have version 0.4.x installed, it must be uninstalled prior to ins
   /usr/lib/python[2.4,2.5,2.6]/site-packages/OpenRTM
 ```
 
-## &aname(source){Source-code};
+<a id="source"></a>
+
+## Source-code
 <table class="table-alt">
   <tr>
     <td>Python版 source code</td>
@@ -41,7 +43,9 @@ If you already have version 0.4.x installed, it must be uninstalled prior to ins
 
 <br>
 ## Packages
-### &aname(winpkg){Windows installer (For Python 2.4,2.5 and 2.6)};
+<a id="winpkg"></a>
+
+### Windows installer (For Python 2.4,2.5 and 2.6)
 
 To install using OpenRTM-aist-Python-1.1.0.msi, Python version 2.4, 2.5 or 2.6 is necessary. The OpenRTM-aist-Python-1.1.0.msi installer will detect the installed Python versions and install OpenRTM-aist and omniORBpy into each of them. There is no need to install omniORBpy separately.
 
@@ -70,7 +74,9 @@ To install using OpenRTM-aist-Python-1.1.0.msi, Python version 2.4, 2.5 or 2.6 i
 </table>
 
 <br>
-### &aname(linuxpkg){Linux packages};
+<a id="linuxpkg"></a>
+
+### Linux packages
 Openrtm.org provides repositories containing packages for Debian, Ubuntu. Please see the following pages for details.
 
 - [Fedora]({{ site.baseurl }}/en/doc/installation/install_1_1/python_1_1/install_fedora_python_1_1/)
@@ -101,7 +107,9 @@ Openrtm.org provides repositories containing packages for Debian, Ubuntu. Please
 
 
 <br>
-## Release notes: 1.1.0-RC1&aname(note);
+<a id="note"></a>
+
+## Release notes: 1.1.0-RC1
 
 1.1.0-RC1, the newest version of OpenRTM-aist for Python, was released on the 4th of Oct 2011. 
 

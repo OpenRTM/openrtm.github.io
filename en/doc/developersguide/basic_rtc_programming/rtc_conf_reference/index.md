@@ -701,7 +701,8 @@ This option specifies the names (module names) of components to create in advanc
 ```
 
 ### manager.components.preconnect
-&aname(preconnect);
+<a id="preconnect"></a>
+
 
 Pre-creation of connections. This option specifies the connectors to create before starting the manager event loop.
 The target components and ports must have been created in advance using the "manager.components.precreate" option.
@@ -719,7 +720,8 @@ If dataflow_type or interface_type is not specified, "dataflow_type = push" and 
 ```
 
 ### manager.components.preactivation
-&aname(preactivation);
+<a id="preactivation"></a>
+
 
 Pre-activation of components. This option specifies the names (module names) of components to activate in advance before starting the manager event loop. The target components must be created in advance with the manager.components.precreate option.
 

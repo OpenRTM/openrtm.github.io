@@ -432,7 +432,8 @@ title: rtミドルウェアサマーキャンプ2019
 
 ## 開発成果
 
-&aname(summercamp2019_group1);
+<a id="summercamp2019_group1"></a>
+
 ### グループ1
 
 - **課題**: 　きゃりーきゃりー
@@ -454,7 +455,8 @@ title: rtミドルウェアサマーキャンプ2019
 <iframe width="560" height="315" src="https://www.youtube.com/embed/aPwBScg-7FA" frameborder="0" allowfullscreen></iframe>
 
 
-&aname(summercamp2019_group2);
+<a id="summercamp2019_group2"></a>
+
 ### グループ2
 
 - **課題**:　ねずpiパーティ４
@@ -476,7 +478,8 @@ title: rtミドルウェアサマーキャンプ2019
 <iframe width="560" height="315" src="https://www.youtube.com/embed/cPDBLhtpQtk" frameborder="0" allowfullscreen></iframe>
 
 
-&aname(summercamp2019_group3);
+<a id="summercamp2019_group3"></a>
+
 ### グループ3
 
 - **課題**:　Dot-to-Dot
@@ -498,7 +501,8 @@ title: rtミドルウェアサマーキャンプ2019
 <iframe width="560" height="315" src="https://www.youtube.com/embed/tLx9igWvpfM" frameborder="0" allowfullscreen></iframe>
 
 
-&aname(summercamp2019_group4);
+<a id="summercamp2019_group4"></a>
+
 ### グループ4
 
 - **課題**:　Laundry machine
@@ -515,7 +519,8 @@ title: rtミドルウェアサマーキャンプ2019
 <iframe width="560" height="315" src="https://www.youtube.com/embed/QBEvD47YJFo" frameborder="0" allowfullscreen></iframe>
 
 
-&aname(summercamp2019_group5);
+<a id="summercamp2019_group5"></a>
+
 ### グループ5
 
 - **課題**:　疲れたあなたを癒します

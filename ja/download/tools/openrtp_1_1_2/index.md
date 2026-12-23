@@ -15,7 +15,8 @@ init
 
 <!-- -&color(red){まだリリースしておりません。準備中です。もうしばらくお待ち下さい。}; -->
 
-&aname(package);
+<a id="package"></a>
+
 ## パッケージ
 
 1.1.2版は Eclipse-4.4.2 ベースです。
@@ -58,7 +59,8 @@ init
 
 インストールについては、[OpenRTM-aistを10分で始めよう！]({{ site.baseurl }}/ja/doc/installation/install_1_1/cpp_1_1/install_windows_1_1/quick_start_1_1_2) のページで手順を紹介しています。<br>
 
-&aname(dl_allinone_linux);
+<a id="dl_allinone_linux"></a>
+
 ### Linux パッケージ
 
 #### 32bit 用
@@ -123,7 +125,8 @@ init
 
 
 ### OpenRTP の起動方法
-&aname(dl_allinone_win);
+<a id="dl_allinone_win"></a>
+
 
 #### Windows でのダウンロードと起動
 
@@ -207,7 +210,8 @@ Linux 版や Mac OS X 版ではこれら IDL の場所を得るために、<span
 手順については[更新方法]({{ site.baseurl }}/ja/doc/toolmanuals/rtcbuilder-1_1_0/update_rtcb_1_1_0)のページをご覧下さい。
 
 <br>
-&aname(binary);
+<a id="binary"></a>
+
 ## jar ファイル
 
 <table class="table-alt">

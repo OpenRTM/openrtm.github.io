@@ -178,7 +178,8 @@ Communication becomes possible by running **ConsoleInComp** and **ConsoleOutComp
 
 
 ## Startup Options
-&aname(runoption);
+<a id="runoption"></a>
+
 The following options can be set in rtc.conf when starting the OpenRTM-aist manager.
 * These options can be used in OpenRTM-aist under development, but may not be implemented in released versions.
 
@@ -254,7 +255,8 @@ A setting example is shown below.
 
 
 ## Connection Options
-&aname(connectoption);
+<a id="connectoption"></a>
+
 The options that can be set in the connector profile when connecting data ports are as follows.
 
 <table class="table-alt">

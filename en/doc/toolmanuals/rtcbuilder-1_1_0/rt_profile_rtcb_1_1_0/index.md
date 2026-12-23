@@ -838,7 +838,8 @@ Detail セクションおよび Documentation セクションの内容は、ユ�
 <div align="center"><strong>XML バリデーションエラーの例</strong></div>
 <br>
 
-&aname(seiyaku);
+<a id="seiyaku"></a>
+
 ### 制約情報の記述方式
 データポートおよびユーザ定義コンフィギュレーション・パラメーターへの制約条件は以下の書式で設定します。
 

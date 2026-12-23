@@ -60,7 +60,8 @@ Install the latest versions whenever possible.
   - If you cannot download it using Microsoft Edge, refer to the OpenRTM-aist download instructions:
     - [Get Started with OpenRTM-aist in 10 Minutes! - Downloading OpenRTM-aist]({{ site.baseurl }}/en/doc/installation/lets_start#toc2)
 
-&aname(Graphviz);
+<a id="Graphviz"></a>
+
 - [Graphviz](https://graphviz.gitlab.io/download/)
   - [windows_10_cmake_Release_graphviz-install-11.0.0-win64.exe](https://gitlab.com/api/v4/projects/4207231/packages/generic/graphviz-releases/11.0.0/windows_10_cmake_Release_graphviz-install-11.0.0-win64.exe)
 

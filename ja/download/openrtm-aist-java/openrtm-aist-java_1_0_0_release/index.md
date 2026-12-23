@@ -28,7 +28,9 @@ title: openrtm-aist-java-1.0.0-release
 - Windowsをご利用の方はmsiでのインストールを推奨します。
 - **jarファイルおよびサンプル**はWindowsとUNIX両方で利用可能です。
 
-## ソースコード&aname(source);
+<a id="source"></a>
+
+## ソースコード
 <table class="table-alt">
   <tr>
     <td>ソースコード</td>
@@ -47,7 +49,8 @@ OpenRTM-aist-Java-1.0.0は動作および開発に以下のJDKを必要としま
 
 <br>
 
-&aname(note);
+<a id="note"></a>
+
 ## リリースノート: Java-1.0.0-RELEASE
 RTミドルウエア：OpenRTM-aist のJava言語版最新バージョン 1.0.0 をリリースいたしました。今回のリリースでは、2008年4月に公式な国際標準となった OMG RTC Specification version 1.0 へ正式に準拠いたしました。
 

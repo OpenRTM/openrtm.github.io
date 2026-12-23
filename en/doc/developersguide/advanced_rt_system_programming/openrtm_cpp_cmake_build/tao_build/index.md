@@ -5,9 +5,9 @@ title: "building tao"
 <!-- Title: TAOのビルド -->
 #contents
 
-## Windows
+## Windows {#windows}
 
-&aname(windows);
+
 
 ### Building ACE+TAO
 
@@ -44,9 +44,9 @@ set ACE_ROOT=C:/work/ACE_wrappers
 TAO_vs2019.sln
 ```
 
-## Ubuntu
+## Ubuntu {#ubuntu}
 
-&aname(ubuntu);
+
 
 ### Building ACE+TAO
 
@@ -87,7 +87,8 @@ make install ssl=1
 
 ### Setting Environment Variables
 
-&aname(ubuntu_env);
+<a id="ubuntu_env"></a>
+
 
 To allow **pkg-config** to detect ACE+TAO, set the **PKG_CONFIG_PATH** environment variable as follows.
 

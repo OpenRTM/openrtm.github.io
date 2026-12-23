@@ -171,7 +171,8 @@ No English version available.
 
 <br>
 
-&aname(dlshvine1.0.0);
+<a id="dlshvine1.0.0"></a>
+
 ### Vine Linux 用
 
 <table class="table-alt">
@@ -201,7 +202,8 @@ No English version available.
 </table>
 <br>
 
-&aname(dlshfedora1.0.0);
+<a id="dlshfedora1.0.0"></a>
+
 
 ### Fedora Core/Fedora 用
 <table class="table-alt">
@@ -286,7 +288,8 @@ No English version available.
 </table>
 <br>
 
-&aname(dlshubuntu1.0.0);
+<a id="dlshubuntu1.0.0"></a>
+
 
 ### Ubuntu 用 
 <table class="table-alt">
@@ -350,7 +353,8 @@ No English version available.
   </tr>
 </table>
 
-&aname(dlshdebian1.0.0);
+<a id="dlshdebian1.0.0"></a>
+
 ### Debian 用 
 <table class="table-alt">
   <tr>

@@ -24,7 +24,8 @@ Eclipse のインストール方法に関しては、
 
 などが参考になります。
 
-&aname(jre_install);
+<a id="jre_install"></a>
+
 ### Java 実行環境 (JRE) のインストール
 Eclipse は Java アプリケーションですので、Oracle の Java 実行環境[(JRE: Java Runtime Environment)](https://www.java.com/ja/download/manual.jsp) をインストールする必要があります。
 すでに、JDK（Java 開発環境、ただし、**1.6以上**）がインストールされている環境では JRE のインストールは必要ありません。（RTCBuilder で、Java のコードを生成させる場合には JRE でなく JDK が必要となります。）
@@ -48,7 +49,8 @@ Eclipse は Java アプリケーションですので、Oracle の Java 実行�
 
 
 
-&aname(eclipse_install);
+<a id="eclipse_install"></a>
+
 ### Eclipse のインストール
 Eclipse の[ダウンロードサイト](http://www.eclipse.org/downloads/index.php) からそれぞれのプラットフォームに対応した Eclipse のアーカイブを<span style="color:default;">ダウンロード</span>;、インストールしてください。
 なお、RTCBuilder と RTSystemEditor の推奨環境は Eclipse3.4.2 です。

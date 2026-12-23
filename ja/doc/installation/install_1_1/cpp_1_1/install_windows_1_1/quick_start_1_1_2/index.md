@@ -138,7 +138,8 @@ ConsoleInComp、ConsoleOutComp は DataInPort、DataOutPort の使用方法を�
 <br>
 
 
-&aname(openrtp_start);
+<a id="openrtp_start"></a>
+
 #### OpenRTP起動
 ここから OpenRTP を操作します。[OpenRTM-aist 1.1.2] > [Tools] の OpenRTP をクリックして起動します。 
 ワークスペースは適当な場所を指定してください。

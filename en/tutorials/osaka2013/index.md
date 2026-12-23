@@ -152,5 +152,6 @@ title: rtミドルウェア強化月間(第2弾)：大阪大学・rtミドルウ
 <div align="center"><a href="130711-05.jpg"><img src="130711-05.jpg" width="60%;"></a></div>
 <br>
 
-&aname(comment);
+<a id="comment"></a>
+
 <!-- -------jp page!!------- -->

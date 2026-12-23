@@ -81,7 +81,8 @@ This may be improved by restarting the PC or uninstalling all of OpenRTM-aist an
 <br>
 <br>
 
-&aname(cmakecompilererrro);
+<a id="cmakecompilererrro"></a>
+
 ### The compiler cannot be found when running CMake
 
 The following error occurs when running CMake.
@@ -213,7 +214,8 @@ After installing OpenRTM, restart the PC and check whether RTM_VC_VERSION is cor
 <br>
 <br>
 
-&aname(errorapplication);
+<a id="errorapplication"></a>
+
 ### "This application has failed to start because the application configuration is incorrect. ..." is displayed
 When trying to start a sample RT component or similar by executing xxxComp.exe, an error like the above may appear.
 This error occurs because the VC++ library runtime components are not present in the execution environment.
@@ -221,7 +223,8 @@ OpenRTM-aist (C++ version) cannot run in an environment where VC++-related devel
 <br>
 <br>
 
-&aname(errorinit);
+<a id="errorinit"></a>
+
 ### The application error "The application failed to initialize properly. ..." is displayed
 When trying to start the name server by executing rtm-naming.bat, an error like the above may appear.
 This error occurs because the VC++ library runtime components are not present in the execution environment.

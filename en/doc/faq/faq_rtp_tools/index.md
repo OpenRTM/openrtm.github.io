@@ -106,8 +106,8 @@ The component name given by "--module-name=" and the service interface name spec
 <br>
 <br>
 
-## Eclipse
-&aname(eclipse);
+## Eclipse {#eclipse}
+
 ### How to start Eclipse
 - For Windows systems 
   - Find eclipse.exe in the Eclipse installation folder and double-click its icon.
@@ -129,7 +129,8 @@ The component name given by "--module-name=" and the service interface name spec
 <br>
 <br>
 
-&aname(rtclinksunjava);
+<a id="rtclinksunjava"></a>
+
 ### A simple method for applying Oracle Java (JRE) to Eclipse in UNIX-like environments
 In UNIX-like environments, it seems common that trying to install Java results in GCJ (The GNU Compiler for Java) being installed (this applies to many Linux distributions). Eclipse tools may malfunction unless Oracle JRE 1.6 or later is used. **If you just want to use Oracle Java only with Eclipse for the time being**, do the following.~
 Obtain the JDK, execute it, and copy the resulting jre directory to the Eclipse installation directory before use.

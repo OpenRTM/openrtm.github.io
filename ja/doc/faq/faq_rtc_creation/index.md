@@ -194,7 +194,8 @@ Time型は OpenRTM で定義されているタイムスタンプのための型�
 <!-- **入出力ポートのデータ型の選択  -->
 <!-- **ConsoleOut でコールバックが必要な訳は？ -->
 
-&aname(errorjavaJDK);
+<a id="errorjavaJDK"></a>
+
 ### 新規 Java プロジェクトが JDK6(1.6)準拠として作成できない
 新規プロジェクトで Java プロジェクトを作成しようとすると、次のようなダイアログが表示されて、JDK準拠が選択できないことがあります。
 <br>
@@ -243,7 +244,8 @@ RTCBuilder を利用し、Java で RTコンポーネント作成するプロジ�
 <br>
 
 
-&aname(Antbuild);
+<a id="Antbuild"></a>
+
 ### 任意のフォルダーにクラスパスを設定して Ant ビルドを行う方法は？
 環境変数 RTM_JAVA_ROOT に OpenRTM-aist (Java版)ライブラリ「OpenRTM-aist-X.X.X.jar」（X.X.Xはバージョンです。）が存在するフォルダー「jar」へのベースパス（親フォルダまでのパス）を設定し、それをクラスパスの設定に用いることで、OpenRTM-aist (Java版)は RTCBuilder でのコード生成と Ant でのビルド実行の連携を築いています。したがって、RTM_JAVA_ROOT は OpenRTM-aist (Java版) のライブラリフォルダーへのパス（ベースパス）を必ず保持していなければならないわけです。ところが、RTM_JAVA_ROOT は本来、OpenRTM-aist (Java版) のインストール場所を指すものなので、結果 OpenRTM-aist (Java版) のライブラリと他のコンポーネント（ドキュメント・サンプル・ユーティリティツール類）は常にそのフォルダー構造を保っていなければなりません。
 <br>
@@ -296,7 +298,8 @@ Eclipse の通常左のビュー「パッケージ・エクスプローラー」
 <br>
 
 
-&aname(Antbuilderror);
+<a id="Antbuilderror"></a>
+
 ### Java で Ant を使ってコマンドラインからビルドするときに例外が表示される
 Java で Ant を実行すると以下のような例外が表示される場合があります。
 

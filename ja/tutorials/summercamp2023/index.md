@@ -418,7 +418,8 @@ IT分野の勉強会で一般に「もくもく会」（集まって個人個人
   - 最終成果報告会の発表資料にモデルが含まれていればそれでも結構です
 
 
-&aname(entry);
+<a id="entry"></a>
+
 <!-- ** サマーキャンプ2023申し込み (8/15〆切) -->
 
 <!-- 本ページのフォームからRTミドルウェアサマーキャンプにお申し込み下さい． -->
@@ -464,7 +465,8 @@ IT分野の勉強会で一般に「もくもく会」（集まって個人個人
 
 ## 開発成果
 
-&aname(summercamp2023_group1);
+<a id="summercamp2023_group1"></a>
+
 ### グループ1
 
 - **課題**: 集荷ロボット
@@ -485,7 +487,8 @@ IT分野の勉強会で一般に「もくもく会」（集まって個人個人
 <iframe width="560" height="315" src="https://www.youtube.com/embed/yscOc2cxrpM" frameborder="0" allowfullscreen></iframe>
 
 
-&aname(summercamp2023_group2);
+<a id="summercamp2023_group2"></a>
+
 ### グループ2
 
 - **課題**: 

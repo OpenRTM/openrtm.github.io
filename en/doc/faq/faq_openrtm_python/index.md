@@ -42,7 +42,8 @@ For example, if settings such as corba.endpoint/corba.endpoints do not match the
 <br>
 <br>
 
-&aname(pythonusage);
+<a id="pythonusage"></a>
+
 ### When rtm-naming.py is executed, omniNames displays "usage:"  
 **Symptom: When rtm-naming.py is executed from a directory containing spaces, such as "C**: \Documents and Settings\Hoge\My Documents", omniNames displays "usage:" and exits.
 
@@ -59,12 +60,14 @@ For example, if settings such as corba.endpoint/corba.endpoints do not match the
 <br>
 <br>
 
-&aname(pythonexe);
+<a id="pythonexe"></a>
+
 ### python.exe does not start  
 Add the Python installation folder to the environment variable Path (such as C:\Python26).
 <br>
 <br>
-&aname(python);
+<a id="python"></a>
+
 ### In an environment where Cygwin is installed, multiple python.exe files may exist 
 In an environment where Cygwin is installed, python.exe may also exist on Cygwin. In that case, the search path to python.exe on Cygwin is usually set to take precedence, so even if the environment variable Path is set properly, a version of python.exe different from the Python that should have been installed this time (that is, the one on Cygwin) may start. In this case, problems due to differences in Python versions will occur. A characteristic of this problem is that it is very difficult to identify the cause. When using the Python version of OpenRTM-aist in an environment where Cygwin or similar software is installed, make sure that python.exe is being started from the Python installation folder of the relevant version.
 
@@ -74,13 +77,15 @@ In an environment where Cygwin is installed, python.exe may also exist on Cygwin
 <br>
 <br>
 
-&aname(MSVCerror);
+<a id="MSVCerror"></a>
+
 ### It exits with the error "MSVCP71.dll was not found, ..." 
 This error occurs because msvcp71.dll is not in the WINDOWS\system32 folder. Obtain msvcp71.dll from [here ](http://www.vector.co.jp/soft/win95/util/se435079.html).
 <br>
 <br>
 
-&aname(rtc.conf);
+<a id="rtc.conf"></a>
+
 ### "Can't open file: ./rtc.conf" or similar is displayed
 :Symptom: rtc.conf cannot be found in the startup folder of the RT component (or on the search path), so it cannot be started.
 In this case, the following is displayed.

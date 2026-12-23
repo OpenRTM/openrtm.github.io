@@ -147,7 +147,8 @@ Ubuntu / Debian
 
 Please see [OpenRTM-aist (C ++ version) 1.2 family installation]({{ site.baseurl }}/en/doc/installation/install_1_2/cpp_1_2) for download method and installation method.
 
-&aname(src);
+<a id="src"></a>
+
 ## Source code
 
 <table class="table-alt">

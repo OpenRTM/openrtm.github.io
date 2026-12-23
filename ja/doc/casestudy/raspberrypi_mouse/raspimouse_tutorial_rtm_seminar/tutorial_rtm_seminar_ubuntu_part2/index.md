@@ -972,7 +972,8 @@ RTSystemEditor の上部にあります [Activate Systems] というアイコン
 
 ## 実機での動作確認
 
-&aname(realrobot);
+<a id="realrobot"></a>
+
 
 講習会で Raspberry Pi マウス実機を用意している場合は実機での動作確認が可能です。
 
@@ -1007,7 +1008,8 @@ Raspberry PiマウスにはRaspberry Piの電源スイッチとモーターの�
 
 #### 電源を切る場合
 
-&aname(shutdown);
+<a id="shutdown"></a>
+
 
 Raspberry Piの電源を切る場合は、電源スイッチから直接オフにはしないようにしてください。
 3つ並んだボタンの中央のボタンを数秒押すとシャットダウンが始まります。

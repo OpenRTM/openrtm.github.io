@@ -81,7 +81,8 @@ PCを再起動する または OpenRTM-aist をすべてアンインストール
 <br>
 <br>
 
-&aname(cmakecompilererrro);
+<a id="cmakecompilererrro"></a>
+
 ### CMake 実行時にコンパイラが見つからない
 
 CMake 実行時に以下のエラーが発生する。
@@ -213,7 +214,8 @@ OpenRTM インストール後に PCを再起動して、環境変数に RTM_VC_V
 <br>
 <br>
 
-&aname(errorapplication);
+<a id="errorapplication"></a>
+
 ### 「このアプリケーションの構成が正しくないため、アプリケーションを開始できませんでした。…」 が表示される
 サンプルの RTコンポーネントなどを起動しようとして、xxxComp.exe を実行すると、上記のようなエラーが出る場合があります。
 このエラーは起動環境上に VC++ライブラリーのランタイムコンポーネントがないために起こります。
@@ -221,7 +223,8 @@ VC++関連の開発環境（Microsoft Visual Studio,Visual C++ Expressなど）�
 <br>
 <br>
 
-&aname(errorinit);
+<a id="errorinit"></a>
+
 ### アプリケーションエラー「アプリケーションを正しく初期化できませんでした。…」が表示される
 ネームサーバー起動しようとして、rtm-naming.bat を実行すると、上記のようなエラーが出る場合があります。
 このエラーは、起動環境上に VC++ライブラリーのランタイムコンポーネントがないために起こります。

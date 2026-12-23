@@ -125,7 +125,8 @@ By specifying options, you can now install packages that meet your needs. Please
 The following JDK is required for the operation and development of OpenRTM-aist-Java-1.2.1.
 - JDK8 (1.8): [Install JDK8]({{ site.baseurl }}/en/doc/installation/common/install_jdk8)
 
-&aname(src);
+<a id="src"></a>
+
 ## Source code
 
 <table class="table-alt">

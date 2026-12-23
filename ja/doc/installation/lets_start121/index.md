@@ -97,7 +97,8 @@ ConsoleInComp、ConsoleOutCompはDataInPort、DataOutPortの使用方法を示�
 <div align="center"><strong>ConsoleIn.batとConsoleOut.bat</strong></div>
 <br>
 
-&aname(openrtp_start);
+<a id="openrtp_start"></a>
+
 ## OpenRTP起動
 - デスクトップのショートカットをクリックして起動します。スタートメニューでは、[OpenRTM-aist 1.2.1 x86_64]>[OpenRTP]と選択してください。先ほど開いたフォルダー画面からOpenRTPをダブルクリックすることによっても起動できます。
   - ワークスペースは適当な場所を指定してください。

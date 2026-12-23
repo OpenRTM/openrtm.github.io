@@ -138,7 +138,8 @@ $ sudo apt-get update
 
 See [OpenRTM-aist (Python version) 1.2 system installation]({{ site.baseurl }}/en/doc/installation/install_1_2/python_1_2) for download and installation methods.
 
-&aname(src);
+<a id="src"></a>
+
 ## Source code
 
 <table class="table-alt">

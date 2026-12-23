@@ -146,4 +146,4 @@ title: rtミドルウェア強化月間(第3弾)：名城大学・rtミドルウ
 <div align="center"><a href="130719-05.jpg"><img src="130719-05.jpg" width="60%;"></a></div>
 <br>
 
-&aname(comment);
+<a id="comment"></a>

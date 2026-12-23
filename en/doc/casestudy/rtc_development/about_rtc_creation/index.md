@@ -98,7 +98,8 @@ There are two ways to change this maximum size.
 
 <!-- **入出力ポートのデータ型の選択  -->
 <!-- **ConsoleOut でコールバックが必要な訳は？ -->
-&aname(errorjavaJDK);
+<a id="errorjavaJDK"></a>
+
 #### A new Java project cannot be created as JDK6 (1.6) compliant
 : |When you try to create a Java project as a new project, a dialog like the following may appear, preventing you from selecting JDK compliance.
 : |For projects that use RTCBuilder to create RT components in Java, the JRE (Java Runtime Environment) specified in this dialog must be the JRE included in the JDK. Since the JRE inside the JDK cannot be selected in the current state, change the settings.
@@ -149,12 +150,9 @@ There are two ways to change this maximum size.
 <div align="center"><strong>Specify that the JRE inside the JDK should be used as the "JRE"</strong></div>
 
 <br>
-````
 
-```markdown
-## Part 2/2
+<a id="Antbuild"></a>
 
-&aname(Antbuild);
 #### How can I configure a classpath to an arbitrary folder and perform an Ant build?
 : |OpenRTM-aist (Java edition) establishes integration between code generation in RTCBuilder and Ant builds by setting the environment variable RTM_JAVA_ROOT to the base path (path to the parent folder) of the "jar" folder containing the OpenRTM-aist (Java edition) library "OpenRTM-aist-X.X.X.jar" (where X.X.X is the version), and using that setting for the classpath. Therefore, RTM_JAVA_ROOT must always contain the path (or base path) to the OpenRTM-aist (Java edition) library folder. However, as its name indicates, RTM_JAVA_ROOT originally points to the installation location of OpenRTM-aist (Java edition). As a result, the OpenRTM-aist (Java edition) libraries and other components (documents, samples, and utility tools) must always retain that folder structure.~
 ~

@@ -159,7 +159,8 @@ OpenRTM-aist用のシステム構築ツールセットです。コマンドラ�
 
 <br>
 
-&aname(OpenCV);
+<a id="OpenCV"></a>
+
 ### OpenCV2.0を用いた画像処理システムのためのRTコンポーネント群
 
 **出展者**
@@ -190,7 +191,8 @@ OpenRTM-aist用のシステム構築ツールセットです。コマンドラ�
 
 <br>
 
-&aname(ARToolKit);
+<a id="ARToolKit"></a>
+
 ### ARToolKitを用いた拡張現実システムのためのRTコンポーネント
 
 **出展者**

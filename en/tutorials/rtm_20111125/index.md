@@ -122,7 +122,8 @@ title: 熊本県産業技術センターrtミドルウエア講習会
 ## 講習会に参加される方へ
 実習形式の講習会に参加される方は、以下の準備をお願いいたします。
 
-&aname(preparation);
+<a id="preparation"></a>
+
 ### 用意するもの 
 実習では以下の準備が必要です。
 
@@ -150,7 +151,8 @@ Windows推奨ですが、Linuxでも実習可能です。
   - Wix
 
 
-&aname(install);
+<a id="install"></a>
+
 ### Windowsで必要なソフトウエア
 
 <span style="color:red;">ソフトウエアのインストールなどあまり行ったことが無い方は、[「RTM講習会参加者の事前準備(Windows編)」]()(No corresponding page available.)にインストール方法をまとめておりますのでそちらを参考にインストールをお願い致します。</span>;

@@ -13,12 +13,14 @@ As a common platform that implements and applies these RTC specifications, the I
 RTSystemEditor is one of the development tools included in OpenRTM-aist, and it provides functions for graphically operating RTCs in real time.
 Also, as its name suggests, it is created as a plugin for the Eclipse integrated development environment, and can be operated seamlessly with existing plugins on Eclipse.
 
-&aname(target);
+<a id="target"></a>
+
 ### Target Audience
 This document is intended for those who already have basic knowledge of RTCs.
 For details about RTCs, refer to the documents from [OMG](http://www.omg.org) or [here]({{ site.baseurl }}/en/doc/aboutopenrtm/rtmiddleware).
 
-&aname(screen);
+<a id="screen"></a>
+
 ### Screen Example
 This section shows an example screen of OpenRTM-aist RT System Editor (hereafter RTSystemEditor).
 
@@ -27,7 +29,8 @@ This section shows an example screen of OpenRTM-aist RT System Editor (hereafter
 <br>
 
 
-&aname(kinou);
+<a id="kinou"></a>
+
 ### Function Overview
 RTSystemEditor provides functions for graphically operating RTCs in real time. The list of provided functions is as follows.
 #clear
@@ -65,7 +68,8 @@ RTSystemEditor provides functions for graphically operating RTCs in real time. T
   </tr>
 </table>
 
-&aname(kankyou);
+<a id="kankyou"></a>
+
 ### Operating Environment
 The environment required for RTSystemEditor operation is as follows.
 

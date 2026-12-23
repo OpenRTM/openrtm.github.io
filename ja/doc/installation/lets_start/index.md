@@ -91,7 +91,8 @@ Microsoft Edge をお使いで、下記メッセージが出てダウンロー�
 
 OpenRTPのRTSystemEditor機能を使い、２つのRTCの接続動作を確認する手順を説明します。
 
-&aname(openrtp_start);
+<a id="openrtp_start"></a>
+
 ### OpenRTP起動
 - デスクトップのショートカットをクリックして起動します。
 <div align="center"><a href="OpenRTP210-001.png"><img src="OpenRTP210-001.png" width="70%;"></a></div>

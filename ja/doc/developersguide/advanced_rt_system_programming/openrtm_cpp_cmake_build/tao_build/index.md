@@ -5,8 +5,8 @@ title: "taoのビルド"
 <!-- Title: TAOのビルド -->
 #contents
 
-## Windows
-&aname(windows);
+## Windows {#windows}
+
 ### ACE+TAOのビルド
 
 以下から ACE+TAO.zip をダウンロードしてください。
@@ -43,8 +43,8 @@ ACE_vs2019.sln (もしくは ACE_vs2017.sln)を Visual Studio で開いてビル
 ```
 
 
-## Ubuntu
-&aname(ubuntu);
+## Ubuntu {#ubuntu}
+
 ### ACE+TAOのビルド
 
 ACE+TAO.tar.gzを入手して以下のコマンドでビルドします。
@@ -83,7 +83,8 @@ SSLIOPを有効にする場合は、以下のように**ssl**オプションを�
 ```
 
 ### 環境変数の設定
-&aname(ubuntu_env);
+<a id="ubuntu_env"></a>
+
 また、pkg-configでACE+TAOを検出するには以下のように環境変数**PKG_CONFIG**を設定する。
 
 ```

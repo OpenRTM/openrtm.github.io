@@ -439,7 +439,8 @@ RTミドルウエアサマーキャンプ実行委員会~
 summercamp2017(at)openrtm.org~
 (at)を＠におきかえてください．~
 
-&aname(entry);
+<a id="entry"></a>
+
 ## 講習会申し込みフォーム
 
 以下のフォームから講習会へお申し込みください。
@@ -518,7 +519,8 @@ summercamp2017(at)openrtm.org~
 
 ## 開発成果
 
-&aname(summercamp2017_group1);
+<a id="summercamp2017_group1"></a>
+
 ### グループ１
 
 - **課題**: 自撮りロボット！
@@ -540,7 +542,8 @@ summercamp2017(at)openrtm.org~
 <iframe width="560" height="315" src="https://www.youtube.com/embed/gWYLmccFF7s" frameborder="0" allowfullscreen></iframe>
 
 
-&aname(summercamp2017_group2);
+<a id="summercamp2017_group2"></a>
+
 ### グループ2
 
 - **課題**: 打ち上がれ！オレの花火！～インスタラクティブ花火第１回つくば花火大会～
@@ -562,7 +565,8 @@ summercamp2017(at)openrtm.org~
 <iframe width="560" height="315" src="https://www.youtube.com/embed/78S534Pva44" frameborder="0" allowfullscreen></iframe>
 
 
-&aname(summercamp2017_group3);
+<a id="summercamp2017_group3"></a>
+
 ### グループ3
 
 - **課題**: ロボットクエスト
@@ -589,7 +593,8 @@ summercamp2017(at)openrtm.org~
 <iframe width="560" height="315" src="https://www.youtube.com/embed/f-zpkKHFVV4" frameborder="0" allowfullscreen></iframe>
 
 
-&aname(summercamp2017_group4);
+<a id="summercamp2017_group4"></a>
+
 ### グループ4
 
 - **課題**: 名刺交換ロボット
@@ -613,7 +618,8 @@ summercamp2017(at)openrtm.org~
 <iframe width="560" height="315" src="https://www.youtube.com/embed/Ebl0I3brEnU" frameborder="0" allowfullscreen></iframe>
 
 
-&aname(summercamp2017_group5);
+<a id="summercamp2017_group5"></a>
+
 ### グループ5
 
 - **課題**: ちょっと安全なピッキングロボットシステム

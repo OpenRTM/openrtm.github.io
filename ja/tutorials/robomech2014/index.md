@@ -246,5 +246,6 @@ title: robomech2014講習会(2014年5月25日)
 <!-- #ref(130522-07.jpg,center,nolink) -->
 <!-- #br -->
 
-&aname(comment);
+<a id="comment"></a>
+
 <!-- ** 参加申込 -->

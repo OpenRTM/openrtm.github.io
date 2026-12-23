@@ -50,7 +50,8 @@ For details on how to install OpenRTM-aist-Java, refer to the ["OpenRTM-aist-Jav
   - [FAQ: How can I set a classpath to any folder and perform an Ant build? ]({{ site.baseurl }}/en/doc/faq/faq_rtc_creation#Antbuild)
 <br>
 
-&aname(javacomp);
+<a id="javacomp"></a>
+
 # About Developing Java RT Components 
 Here, we introduce the procedure for developing Java RT components. As a sample, we will use a component with the following specifications.<br>
 <div align="center"><strong>Table 2-1 Sample Component Specifications</strong><br><br></div>

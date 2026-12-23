@@ -63,7 +63,9 @@ cv::flip 関数は、OpenCV で標準的に用いられている cv::Mat 型の�
 </table>
 
 
-### コンポーネントの仕様 &aname(flip_info);
+<a id="flip_info"></a>
+
+### コンポーネントの仕様
 
 これから作成するコンポーネントを Flip コンポーネントと呼ぶことにします。
 

@@ -510,7 +510,8 @@ RTコンポーネントの再利用性を高めていく上で有用なツール
 
 ## 開発成果
 
-&aname(summercamp2014_group1);
+<a id="summercamp2014_group1"></a>
+
 ### グループ１
 
 - **課題**: 人とロボットのアルゴリズム体操
@@ -532,7 +533,8 @@ RTコンポーネントの再利用性を高めていく上で有用なツール
 <iframe width="560" height="315" src="https://www.youtube.com/embed/F6YMIWNyhKk" frameborder="0" allowfullscreen></iframe>
 
 
-&aname(summercamp2014_group2);
+<a id="summercamp2014_group2"></a>
+
 ### グループ２
 
 - **課題**: 邪魔にならない掃除ロボット
@@ -554,7 +556,8 @@ RTコンポーネントの再利用性を高めていく上で有用なツール
 <iframe width="560" height="315" src="https://www.youtube.com/embed/2YZMXCmwXCE" frameborder="0" allowfullscreen></iframe>
 
 
-&aname(summercamp2014_group3);
+<a id="summercamp2014_group3"></a>
+
 ### グループ３
 
 - **課題**: お絵描きKobuki
@@ -575,7 +578,8 @@ RTコンポーネントの再利用性を高めていく上で有用なツール
 <iframe width="560" height="315" src="https://www.youtube.com/embed/ZHiQKnMZN6k" frameborder="0" allowfullscreen></iframe>
 
 
-&aname(summercamp2014_group4);
+<a id="summercamp2014_group4"></a>
+
 ### グループ４
 
 - **課題**: 競KOBUKI
@@ -629,5 +633,6 @@ RTコンポーネントの再利用性を高めていく上で有用なツール
 <div align="center"><a href="2014camp-11.jpg"><img src="2014camp-11.jpg" width="60%;"></a></div>
 <br>
 
-&aname(comment);
+<a id="comment"></a>
+
 <!-- -------jp page!!------- -->

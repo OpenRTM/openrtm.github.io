@@ -5,11 +5,11 @@ title: "omniorbのビルド"
 <!-- Title: omniORBのビルド -->
 #contents
 
-## Windows
+## Windows {#windows}
 
 ### omniORBのビルド
 
-&aname(windows);
+
 
 ビルドにはPython、Cygwinのインストールが必要です。
 
@@ -85,7 +85,8 @@ omniORBpyフォルダに移動してmakeコマンドを実行します。
 
 ### 環境変数の設定
 
-&aname(windows_env);
+<a id="windows_env"></a>
+
 
 omniORB、omniORBpyの動作確認をするためには環境変数**PATH**、**PYTHONPATH**の設定が必要です。
 
@@ -95,11 +96,11 @@ omniORB、omniORBpyの動作確認をするためには環境変数**PATH**、**
  set PYTHONPATH=%omniORB_DIR%\lib\x86_win32;%omniORB_DIR%\lib\python;%PYTHONPATH%
 ```
 
-## Ubuntu
+## Ubuntu {#ubuntu}
 
 ### omniORBのビルド
 
-&aname(ubuntu);
+
 
 sslTp、httpTp機能を使う場合はOpenSSLのインストールが必要です。
 
@@ -135,7 +136,8 @@ omniORBpyのビルドを実行します。
 
 ### 環境変数の設定
 
-&aname(ubuntu_env);
+<a id="ubuntu_env"></a>
+
 
 omniORB、omniORBpyの動作確認をするためには環境変数**PATH**、**LD_LIBRARY_PATH**、**PYTHONPATH**の設定が必要です。
 

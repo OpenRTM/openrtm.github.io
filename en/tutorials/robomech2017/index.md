@@ -125,7 +125,8 @@ LEGO Mindstorms EV3 は LEGO の Mindstorms シリーズの新しいパッケー
 <span style="color:red;">Windowsのファイアウォールは必ず切っておいてください。</span>;
 <span style="color:red;">セキュリティーソフトにもファイアウォールが設定されている場合がありますので、そちらもOFFにしておいてください。</span>;
 
-&aname(software_install);
+<a id="software_install"></a>
+
 ### 事前にインストールするソフトウエア
 
 

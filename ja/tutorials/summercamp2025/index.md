@@ -507,7 +507,8 @@ IT分野の勉強会で一般に「もくもく会」（集まって個人個人
 
 ## 開発成果
 
-&aname(summercamp2024_group1);
+<a id="summercamp2024_group1"></a>
+
 ### グループ1
 - **課題**: ペットロボット「ポンポン」- 主人をお出迎え! (＞ω＜)
   - [プロジェクトページ](/ja/project/summercamp20251)（Projectページはリンク切れです）(no_page)
@@ -529,7 +530,8 @@ IT分野の勉強会で一般に「もくもく会」（集まって個人個人
 <iframe width="560" height="315" src="https://www.youtube.com/embed/wWuxPTDONbw" frameborder="0" allowfullscreen></iframe>
 
 
-&aname(summercamp2024_group2);
+<a id="summercamp2024_group2"></a>
+
 ### グループ2
 - **課題**: 異種ハードウェア遠隔操作可能双腕システム
   - [プロジェクトページ](/ja/project/summercamp20252)（Projectページはリンク切れです）(no_page)
@@ -547,7 +549,8 @@ IT分野の勉強会で一般に「もくもく会」（集まって個人個人
 
 
 
-&aname(summercamp2024_group3);
+<a id="summercamp2024_group3"></a>
+
 ### グループ3
 - **課題**: 音声駆動マニピュレーションシステム
   - [プロジェクトページ](/ja/project/summercamp20253)（Projectページはリンク切れです）(no_page)

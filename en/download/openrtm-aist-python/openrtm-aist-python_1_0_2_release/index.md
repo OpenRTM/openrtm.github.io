@@ -28,7 +28,8 @@ No English version available.
   /usr/lib/python[2.4,2.5,2.6]/site-packages/OpenRTM
 ```
 
-&aname(source)
+<a id="source"></a>
+
 ## ソースコード
 <table class="table-alt">
   <tr>
@@ -60,7 +61,8 @@ No English version available.
 <!-- |Python-2.6.2|[[python-2.6.2.msi:http://www.python.org/ftp/python/2.6.2/python-2.6.2.msi]]|[[python.org:http://www.python.org]]| -->
 
 <br>
-&aname(linuxpkg)
+<a id="linuxpkg"></a>
+
 ### Linux パッケージ
 Vine Linux、Fedora、Ubuntu、Debian の各ディストリビューション用のパッケージを www.openrtm.org 上のリポジトリサーバーにて配布しています。
 詳細は、以下のドキュメントを参照してください。
@@ -100,7 +102,8 @@ Vine Linux、Fedora、Ubuntu、Debian の各ディストリビューション用
 
 
 <br>
-&aname(note);
+<a id="note"></a>
+
 ## リリースノート: 1.0.2-RELEASE
 
 - [OpenRTM-aist-Python-1.0.2-RELEASE.tar.gz]()(No corresponding page available.) -- 2012.02.20リリース

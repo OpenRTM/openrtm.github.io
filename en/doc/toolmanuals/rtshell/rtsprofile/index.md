@@ -75,8 +75,8 @@ For more detailed documentation, refer to the documentation written with Doxygen
 
 For samples, refer to the [rtshell source](https://github.com/OpenRTM/rtshell).
 
-&aname(repo);
-<a name="repo">
+<a id="repo"></a>
+
 ## Repository 
 
 The latest source is available in the [Git repository on github](http://github.com/gbiggs/rtsprofile). You can download it by clicking "Download source".

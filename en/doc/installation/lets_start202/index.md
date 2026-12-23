@@ -212,7 +212,8 @@ The following console windows will appear.
 
 <br>
 
-&aname(openrtp_start);
+<a id="openrtp_start"></a>
+
 
 ## Starting OpenRTP
 

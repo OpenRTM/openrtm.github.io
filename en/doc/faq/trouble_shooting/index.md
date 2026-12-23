@@ -31,7 +31,8 @@ Review the firewall settings or turn it off so that the component can communicat
 <br>
 ### Windows
 
-&aname(tokkenn);
+<a id="tokkenn"></a>
+
 #### During installer execution, a message such as "... privileges are insufficient." is displayed, and installation cannot continue
   - Log on as a user with Administrator privileges and perform the installation.
 <br>
@@ -104,7 +105,8 @@ The port number does not necessarily need to be specified, but be sure to add **
 ## OpenRTM-aist (C++ Version)
 ### Windows
 
-&aname(cmakecompilererrro)
+<a id="cmakecompilererrro"></a>
+
 #### The compiler cannot be found when running CMake
 
 The following error occurs when running CMake.
@@ -202,12 +204,14 @@ A workaround for this is to copy rc.exe and rcdll.dll to the tool directory of t
   - Copy rc.exe and rcdll.dll from the Explorer window opened in step 1 to the tool directory opened in step 2
 
 
-&aname(errorinit);
+<a id="errorinit"></a>
+
 #### Application error: "The application failed to initialize properly. ..."
 : |When trying to start the name server by executing rtm-naming.bat, an error like the above may appear. This error occurs because the VC++ library runtime components are not present in the execution environment. OpenRTM-aist (C++ version) cannot run in an environment where VC++-related development environments (Microsoft Visual Studio, Visual C++ Express, etc.) are not installed, so be sure to install a VC++-related development environment.~
 OpenRTM-aist (C++ version) includes versions based on VC8 (VS2005) and versions based on VC9 (VS2008). If you used a VC8-based installer such as OpenRTM-aist-X.X.X-jp_vc8.msi (where X.X.X is the version), install the [Microsoft Visual C++ 2005 SP1 Redistributable Package (x86) ](http://www.microsoft.com/downloads/details.aspx?FamilyID=200b2fd9-ae1a-4a14-984d-389c36f85647&DisplayLang=ja). If you used a VC9-based installer such as OpenRTM-aist-X.X.X-jp_vc9.msi (where X.X.X is the version), install the [Microsoft Visual C++ 2008 Redistributable Package (x86) ](http://www.microsoft.com/downloads/details.aspx?displaylang=ja&FamilyID=9b2da534-3e03-4391-8a4d-074b9f2bc1bf).
 <br>
-&aname(errorapplication);
+<a id="errorapplication"></a>
+
 #### "This application has failed to start because the application configuration is incorrect. ..." 
 When trying to start a sample RT component or similar by executing xxxComp.exe, an error like the above may appear. This error occurs because the VC++ library runtime components are not present in the execution environment. OpenRTM-aist (C++ version) cannot run in an environment where VC++-related development environments (Microsoft Visual Studio, Visual C++ Express, etc.) are not installed, so be sure to install a VC++-related development environment.~
 
@@ -285,7 +289,8 @@ Most configure errors occur when required packages cannot be found. If an error 
 #### The build does not complete even after running make, or an error occurs when running make. 
 The package installation or the build of OpenRTM-aist (C++ version) may be incomplete. Start the automatic package installer again and redo the process from package installation. If any error message is displayed on the processing screen during package installation, manually install only the relevant package and then run configure. After confirming that no error message is displayed when running configure, run make again to complete the build.
 <br>
-&aname(openrtminstfault);
+<a id="openrtminstfault"></a>
+
 #### OpenRTM-aist installation fails 
 If an old version of OpenRTM-aist has not been completely uninstalled, a new version cannot be installed. Uninstall the old version once, and then perform the installation again.
 ##### Common to Vine, Fedora, ubuntu, and debian:
@@ -325,7 +330,8 @@ Uninstall using the apt-get command. Perform the uninstall using the following p
  #apt-get remove OpenRTM-aist
 ```
 <br>
-&aname(notusecd);
+<a id="notusecd"></a>
+
 #### A CD is requested when performing installation using apt-get or similar 
 In distributions such as Ubuntu and Debian, when performing installation using apt-get, pkg_install_ubuntu.sh, or pkg_install_debian.sh, you may be asked for a CD as follows.
 Media change:~
@@ -380,7 +386,8 @@ The SimpleIO execution script run.sh assumes that the terminal window is one of 
 
 ## OpenRTM-aist (Python Version)
 ### Windows
-&aname(pythonusage);
+<a id="pythonusage"></a>
+
 #### When rtm-naming.py is executed, omniNames displays "usage:" and exits  
 ##### Symptom
 When rtm-naming.py is executed from a directory whose name contains spaces, such as "C:\Documents and Settings\Hoge\My Documents", omniNames displays "usage:" and exits.
@@ -396,12 +403,14 @@ This is due to a bug in rtm-naming.py. If the above symptom occurs, use one of t
 ```
 <br>
 
-&aname(pythonexe);
+<a id="pythonexe"></a>
+
 #### python.exe does not start  
 Add the Python installation folder to the environment variable Path (such as C:\Python26).
 <br>
 
-&aname(python);
+<a id="python"></a>
+
 #### In an environment where Cygwin is installed, multiple python.exe files may exist 
 In an environment where Cygwin is installed, python.exe may also exist on Cygwin. In that case, the search path to python.exe on Cygwin is usually set to take precedence, so even if the environment variable Path is set properly, a version of python.exe different from the Python that should have been installed this time (that is, the one on Cygwin) may start. In this case, problems due to differences in Python versions will occur. A characteristic of this problem is that it is very difficult to identify the cause. When using the Python version of OpenRTM-aist in an environment where Cygwin or similar software is installed, make sure that python.exe is being started from the Python installation folder of the relevant version.
 - Example confirmation methods: Check the version with python -V; in an environment with Cygwin, check which python.exe is being executed with which python; etc.
@@ -412,12 +421,14 @@ In an environment where Cygwin is installed, python.exe may also exist on Cygwin
 - This error occurs because mscr71.dll cannot be found. Obtain msvcr71.dll from [here](http://reddog.s35.xrea.com/wiki/MSVCR71.DLL.html) and copy it to a location where the path is set.
 <br>
 
-&aname(MSVCerror);
+<a id="MSVCerror"></a>
+
 #### It exits with the error "MSVCP71.dll was not found, ..." 
 ** |This error occurs because msvcp71.dll is not in the WINDOWS\system32 folder. Obtain msvcp71.dll from [here](http://www.vector.co.jp/soft/win95/util/se435079.html).
 <br>
 
-&aname(rtc.conf);
+<a id="rtc.conf"></a>
+
 #### "Can't open file: ./rtc.conf" or similar is displayed.
 rtc.conf cannot be found in the startup folder of the RT component (or on the search path), so it cannot be started. In this case, the following is displayed.~
 ```
@@ -468,7 +479,8 @@ Since Java CORBA splits data at 100 kB, when exchanging data larger than this, i
 <br>
 ### Windows
 
-&aname(JDKver);
+<a id="JDKver"></a>
+
 #### "java -version" differs from the installed JDK version. 
 If a JRE (Java Runtime Environment) newer than the JDK is already installed, "java -version" may remain the JRE version even after installing the JDK. This section explains how to check the installation in this case.
 - How to check in "Add or Remove Programs"
@@ -489,7 +501,8 @@ If a JRE (Java Runtime Environment) newer than the JDK is already installed, "ja
 
 ### Unix
 
-&aname(javafedora);
+<a id="javafedora"></a>
+
 #### Handling Java installation on FedoraCore 
 If the OS is FedoraCore, installing Java with yum may install GCJ (The GNU Compiler for Java), and using that GCJ may cause several problems.~
 If problems occur, first check whether Oracle Java is being used.

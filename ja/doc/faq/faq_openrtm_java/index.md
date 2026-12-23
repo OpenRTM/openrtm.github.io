@@ -60,7 +60,8 @@ PCを再起動する または OpenRTM-aist をすべてアンインストール
 
 ## UNIX
 
-&aname(fedoraNS);
+<a id="fedoraNS"></a>
+
 ### FedoraCore で RTSystemEditor の NameService View にエラーが表示される
 OS が FedoraCore の場合、yum にて Java をインストールすると GCJ (The GNU Compiler for Java ) がインストールされてしまい、その GCJ を使用すると RTSystemEditorのNameService View にエラーが表示されることがあります。~
 エラーが表示された場合は、まず、Oracle の Java が使用されているか確認してください。~
@@ -73,7 +74,8 @@ Eclipse だけで Oracle の Java を使用したい場合は、jdk-xxx-linux-i5
 <br>
 <br>
 
-&aname(javafedora);
+<a id="javafedora"></a>
+
 ### FedoraCore で Java をインストールする際の対応 
 OS が FedoraCore の場合、yum にて Java をインストールすると GCJ (The GNU Compiler for Java ) がインストールされてしまい、その GCJ を使用するといくつかの不具合が生じる事があります。~
 不具合が発生した場合は、まず、Oracle の Java が使用されているかの確認をしてください。

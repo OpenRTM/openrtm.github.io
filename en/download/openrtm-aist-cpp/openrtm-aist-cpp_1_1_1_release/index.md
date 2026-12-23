@@ -10,7 +10,8 @@ title: openrtm-aist c++ 1.1.1-release
 
 - <span style="color:red;">RT-Components for versions 1.0.0 and 1.1.0 are compatible with each other. However, since the port connection rules have slightly changed, tools (for example RTSystemEditor) must support version 1.1.x.</span>;
 
-&aname(src);
+<a id="src"></a>
+
 ## Source Code
 
 <table class="table-alt">

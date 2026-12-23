@@ -49,7 +49,8 @@ title: rtコンポーネント作成(java版)
   - [FAQ: 任意のフォルダーにクラスパスを設定してAnt ビルドを行う方法は？ ]({{ site.baseurl }}/ja/doc/faq/faq_rtc_creation#Antbuild)
 <br>
 
-&aname(javacomp);
+<a id="javacomp"></a>
+
 # Java版RTコンポーネントの開発について 
 　ここでは、Java版 RTコンポーネントの開発を行う場合の手順をご紹介します。サンプルとして以下のような仕様のコンポーネントを取り上げます。<br>
 <div align="center"><strong>表 2-1 サンプルコンポーネントの仕様</strong><br><br></div>

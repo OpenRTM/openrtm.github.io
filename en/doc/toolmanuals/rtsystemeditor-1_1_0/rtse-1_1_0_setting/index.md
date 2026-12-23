@@ -12,7 +12,8 @@ title: 設定画面
 ここでは、 RT System Editor の設定画面について説明します。
 RT System Editor の設定画面は、メニューの [window] > [preferences] > [RT System Editor] で表示することができます。
 
-&aname(cycle);
+<a id="cycle"></a>
+
 ### 接続
 接続設定では、状態通知オブザーバーのハートビートの設定、および接続周期の設定を行います。<br>
 状態通知オブザーバー対応のミドルウェア（OpenRTM-aist 1.1以降）では、オブザーバーへのハートビート送信により RTC の生存確認を行います。ハートビートの設定項目は以下のとおりです。
@@ -46,7 +47,8 @@ RT System Editor の設定画面は、メニューの [window] > [preferences] >
 <br>
 
 
-&aname(color);
+<a id="color"></a>
+
 ### 表示色
 表示色の設定画面では、システムエディタにて表示される RTC と ExecutionContext 状態の色を設定することができます。
 それぞれの状態の意味については、[システムエディタのRTCの表示]({{ site.baseurl }}/en/doc/toolmanuals/rtsystemeditor-1_1_0/rtse-1_1_0_display#RTCcolor)をご覧ください。
@@ -57,7 +59,8 @@ RT System Editor の設定画面は、メニューの [window] > [preferences] >
 <br>
 
 
-&aname(icon);
+<a id="icon"></a>
+
 ### アイコン
 アイコンの設定画面では、システムエディタで表示する RTC に付与されるアイコン画像と、表示対象のパターンを設定することができます。
 表示対象は RTC の種別、もしくはカテゴリのパターンを設定します。
@@ -82,7 +85,8 @@ XML ファイルへ保存することができます。
 <br>
 
 
-&aname(offline);
+<a id="offline"></a>
+
 ### オフラインエディタ
 オフラインエディタでポート接続時に選択できるパラメーターを設定することができます。<br>
 設定可能な項目は [Interface Type]、[Data Flow Type]、[Subscription Type] で、ポート接続時にここで設定したパラメーターから値を選択することができます。
@@ -94,7 +98,8 @@ XML ファイルへ保存することができます。
 <br>
 
 
-&aname(online);
+<a id="online"></a>
+
 ### オンラインエディタ
 オンラインエディタで、RTC のアクション実行時に、事前の実行確認を行うかを設定します。
 初期値はチェックなし（確認を行わない）です。
@@ -106,7 +111,8 @@ XML ファイルへ保存することができます。
 
 ## RT Name Service View
 
-&aname(ns-conn);
+<a id="ns-conn"></a>
+
 ### 接続周期
 接続周期とは、RT Name Service View がシステムの情報を収集して表示へ反映する周期のことです。&br
 接続周期は、ネームサービスビューとシステムエディタの2つがあります。単位はミリ秒で、0 を指定した場合には、同期は行われません。
@@ -116,7 +122,8 @@ XML ファイルへ保存することができます。
 <br>
 
 
-&aname(ns-sync);
+<a id="ns-sync"></a>
+
 ### 同期
 タイムアウト待ち時間は、システムの情報を収集する際、システムとの接続が確立されない場合に待機する時間です（単位はミリ秒）。
 

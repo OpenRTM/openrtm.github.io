@@ -247,7 +247,8 @@ manager.components.preactivation: ConsoleIn0, rtcloc.ssliop://localhost:2810/*/C
 
 ## Using rtshell
 
-&aname(rtshell);
+<a id="rtshell"></a>
+
 
 First, the currently distributed version of rtshell does not support this feature, so you need the latest versions of rtctree, rtshell, and rtsprofile.
 

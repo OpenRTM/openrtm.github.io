@@ -290,7 +290,8 @@ Participants are requested to prepare the following deliverables and present the
 
 ## Development Results
 
-&aname(summercamp2024_group1);
+<a id="summercamp2024_group1"></a>
+
 ### Group 1
 
 - **Theme**: Tag Game
@@ -305,7 +306,8 @@ Participants are requested to prepare the following deliverables and present the
 
 <iframe width="560" height="315" src="https://www.youtube.com/embed/EMdSnk6KxfA" frameborder="0" allowfullscreen></iframe>
 
-&aname(summercamp2024_group2);
+<a id="summercamp2024_group2"></a>
+
 ### Group 2
 
 - **Theme**: Automatic Parking Robot
@@ -321,7 +323,8 @@ Participants are requested to prepare the following deliverables and present the
 <iframe width="560" height="315" src="https://www.youtube.com/embed/8LCNtiDqKJk" frameborder="0" allowfullscreen></iframe>
 
 
-&aname(summercamp2024_group3);
+<a id="summercamp2024_group3"></a>
+
 ### Group 3
 
 - **Theme**: Remote Management System for Autonomous Mobile Robots
@@ -342,7 +345,8 @@ Participants are requested to prepare the following deliverables and present the
 <iframe width="560" height="315" src="https://www.youtube.com/embed/JeMvhzOGg3Y" frameborder="0" allowfullscreen></iframe>
 
 
-&aname(summercamp2024_group4);
+<a id="summercamp2024_group4"></a>
+
 ### Group 4
 
 - **Theme**: A Robot That Can Automatically Escape from a Maze

@@ -98,7 +98,8 @@ omniORBでは、giop (General Inter-ORB Protocol)で扱えるサイズはデフ�
 
 <!-- **入出力ポートのデータ型の選択  -->
 <!-- **ConsoleOut でコールバックが必要な訳は？ -->
-&aname(errorjavaJDK);
+<a id="errorjavaJDK"></a>
+
 #### 新規 Java プロジェクトが JDK6(1.6)準拠として作成できない
 : |新規プロジェクトで Java プロジェクトを作成しようとすると、次のようなダイアログが表示されて、JDK準拠が選択できないことがあります。
 : |RTCBuilder を利用し、Java で RTコンポーネント作成するプロジェクトでは、このダイアログにおいて指定する JRE（Java実行環境）を JDK 内に含まれている JRE とする必要があります。このままでは JDK内の JRE を選択できないため設定を変更します。
@@ -150,7 +151,8 @@ omniORBでは、giop (General Inter-ORB Protocol)で扱えるサイズはデフ�
 
 <br>
 
-&aname(Antbuild);
+<a id="Antbuild"></a>
+
 #### 任意のフォルダーにクラスパスを設定して Ant ビルドを行う方法は？
 : |環境変数 RTM_JAVA_ROOT に OpenRTM-aist (Java版)ライブラリ「OpenRTM-aist-X.X.X.jar」（X.X.Xはバージョンです。）が存在するフォルダ「jar」へのパスのベースパス（親フォルダまでのパス）を設定し、それをクラスパスの設定に用いることで、OpenRTM-aist (Java版)はRTCBuilderでのコード生成とAntでのビルド実行の連携を築いています。したがって、RTM_JAVA_ROOT は OpenRTM-aist (Java版) のライブラリフォルダへのパス（のベースパス）を必ず保持していなければならないわけです。ところが、RTM_JAVA_ROOT はその名の示すとおり、本来 OpenRTM-aist (Java版)のインストール場所を指すものなので、結果 OpenRTM-aist (Java版) のライブラリと他のコンポーネント（ドキュメント・サンプル・ユーティリティツール類）は常にそのフォルダー構造を保っていなければならないことになります。~
 ~

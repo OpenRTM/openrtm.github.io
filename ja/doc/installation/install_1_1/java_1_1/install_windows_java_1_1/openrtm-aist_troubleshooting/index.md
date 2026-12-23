@@ -31,7 +31,8 @@ RTSystemEditor が動作しているPCからコンポーネントを起動した
 <br>
 ### Windows
 
-&aname(tokkenn);
+<a id="tokkenn"></a>
+
 #### インストーラー実行中に「…特権が不足しています。」などと表示されて、インストールが続行できない
 : |Administrator特権を持つユーザーとしてログオンし、インストール作業を行ってください。
 <br>
@@ -102,7 +103,8 @@ ping が通っても、ファイアウォールなどで接続が禁止されて
 ## OpenRTM-aist (C++版)
 ### Windows
 
-&aname(cmakecompilererrro)
+<a id="cmakecompilererrro"></a>
+
 #### CMake 実行時にコンパイラが見つからない
 
 CMake 実行時に以下のエラーが発生する。
@@ -203,12 +205,14 @@ Visual Studio インストール時に、C++コンパイラを含む Visual C++ 
   - 1.で開いたエクスプローラから rc.exe、rcdll.dll を2.で開いたツールディレクトリにコピーする
 
 
-&aname(errorinit);
+<a id="errorinit"></a>
+
 #### アプリケーションエラー「アプリケーションを正しく初期化できませんでした。…」
 : |ネームサーバー起動しようとして、rtm-naming.bat を実行すると、上記のようなエラーが出る場合があります。このエラーは起動環境上に VC++ライブラリのランタイムコンポーネントがないために起こります。VC++関連の開発環境（Microsoft Visual Studio 、Visual C++  Expressなど）をインストールしていない環境では OpenRTM-aist (C++版) を動作させることはできませんので、必ず VC++関連の開発環境をインストールしてください。~
 OpenRTM-aist (C++版)には、VC8（VS2005）ベースのものと、VC9（VS2008）ベースのものがあります。OpenRTM-aist-X.X.X-jp_vc8.msi（X.X.Xはバージョンです。)などのVC8ベースのインストーラーを使用した場合は[Microsoft Visual C++ 2005 SP1 再頒布可能パッケージ (x86) ](http://www.microsoft.com/downloads/details.aspx?FamilyID=200b2fd9-ae1a-4a14-984d-389c36f85647&DisplayLang=ja)を、OpenRTM-aist-X.X.X-jp_vc9.msi（X.X.Xはバージョンです。)などのVC9ベースのインストーラーを使用した場合は[Microsoft Visual C++ 2008 再頒布可能パッケージ (x86) ](http://www.microsoft.com/downloads/details.aspx?displaylang=ja&FamilyID=9b2da534-3e03-4391-8a4d-074b9f2bc1bf)をインストールしてください。
 <br>
-&aname(errorapplication);
+<a id="errorapplication"></a>
+
 #### 「このアプリケーションの構成が正しくないため、アプリケーションを開始できませんでした。…」 
 
 サンプルの RTコンポーネントなどを起動しようとして、xxxComp.exe を実行すると、上記のようなエラーが出る場合があります。このエラーは起動環境上に VC++ライブラリのランタイムコンポーネントがないために起こります。VC++関連の開発環境（Microsoft Visual Studio,Visual C++ Expressなど）をインストールしていない環境では OpenRTM-aist (C++版) を動作させることはできませんので、必ず VC++関連の開発環境をインストールしてください。~
@@ -306,7 +310,8 @@ configure のエラーの大半は、必要なパッケージが見つからな�
 #### make を実行してもビルドが完了しない。または make の実行エラーが出る。 
 パッケージのインストールまたは OpenRTM-aist (C++版)のビルドが不完全な可能性があります。もう一度パッケージの自動インストーラーを起動して、パッケージのインストールからやり直してください。パッケージのインストール中の処理画面に何らかのエラーメッセージが出てきた場合、該当するパッケージだけを手動でインストールするなどしてから configure を実行してください。configure を実行してエラーメッセージが出ないことを確認してから、再度 make を実行してビルドを完了させてください。
 <br>
-&aname(openrtminstfault);
+<a id="openrtminstfault"></a>
+
 #### OpenRTM-aist のインストールに失敗する 
 古いバージョンの OpenRTM-aist が完全にアンインストールされていない場合、新しいバージョンのインストールができません。古いバージョンを一度アンインストールしてから、再度インストール作業をします。
 ##### Vine・Fedora・ubuntu・debian共通：
@@ -346,7 +351,8 @@ apt-getコマンドでアンインストールする。次の手順でアンイ�
  #apt-get remove OpenRTM-aist
 ```
 <br>
-&aname(notusecd);
+<a id="notusecd"></a>
+
 #### apt-get などを使用してインストール作業を行うときに CD を要求される 
 Ubuntu、Debian などのディストリビューションで、apt-get や pkg_install_ubuntu.sh, pkg_install_debian.sh を使用してインストール作業をしていると、次のように CD を求められることがあります。
 メディア変更:~
@@ -401,7 +407,8 @@ SimpleIO の実行スクリプト run.sh では、ターミナルウィンドウ
 
 ## OpenRTM-aist (Python版)
 ### Windows
-&aname(pythonusage);
+<a id="pythonusage"></a>
+
 #### rtm-naming.py を実行したら、omniNames が"usage:"を表示して終了してしまう  
 ##### 症状
 rtm-naming.pyを"C:\Documents and Settings\Hoge\My Documents"等ディレクトリ名に空白が入っているディレクトリから実行した場合、omniNamesは"usage:"を表示して終了してしまいます。
@@ -418,12 +425,14 @@ rtm-naming.pyを"C:\Documents and Settings\Hoge\My Documents"等ディレクト�
 ```
 <br>
 
-&aname(pythonexe);
+<a id="pythonexe"></a>
+
 #### python.exeが起動しない  
 環境変数 PathにPython インストールフォルダーを追加しておいてください(`C:\Python26`など)。
 <br>
 
-&aname(python);
+<a id="python"></a>
+
 #### Cygwin をインストールしている環境では python.exe が複数存在する場合がある 
 Cygwin をインストールしている環境では、Cygwin上にも python.exe が存在する場合があります。その場合は、通例 Cygwin上の python.exe へのサーチパスが優先されるよう設定されるため、環境変数 Path を適切に設定しているのにもかかわらず、今回導入したはずの Python とは違うバージョンの（すなわちCygwin上の）python.exe が起動してしまう場合があります。この場合、Python のバージョンの違いによる不具合が発生してしまいます。この問題は非常に原因が特定しづらいのが特徴です。このように Cygwin などをインストールしている環境で OpenRTM-aist Python版を使う場合は、該当バージョンのpythonインストールフォルダーから python.exe が起動していることを確認してください。
 
@@ -437,12 +446,14 @@ Cygwin をインストールしている環境では、Cygwin上にも python.ex
 mscr71.dll が見つからないために発生するエラーです。msvcr71.dll を[こちら](http://reddog.s35.xrea.com/wiki/MSVCR71.DLL.html)から入手して、パスが通ったところにコピーしてください。)
 <br>
 
-&aname(MSVCerror);
+<a id="MSVCerror"></a>
+
 #### 「MSVCP71.dll が見つからなかったため、…」というエラーで終了する 
 WINDOWS\system32フォルダー内に msvcp71.dll がないために発生するエラーです。msvcp71.dll を[こちら](http://www.vector.co.jp/soft/win95/util/se435079.html)から入手してください。
 <br>
 
-&aname(rtc.conf);
+<a id="rtc.conf"></a>
+
 #### 「Can't open file: ./rtc.conf」などと表示される。
 RTコンポーネントの起動フォルダー（あるいはサーチパス上）に rtc.conf が見つからないため、起動できない状態です。この場合、次のように表示されます。~
 
@@ -496,7 +507,8 @@ Java の CORBA ではデータを100kBで分割するので、これを超える
 <br>
 ### Windows
 
-&aname(JDKver);
+<a id="JDKver"></a>
+
 #### 「java -version」がインストールした JDK のバージョンと異なる。 
 すでに JDK よりも新しいバージョンの JRE（Java Runtime Environment）がインストールされている場合は、JDK をインストールしても「java -version」が JRE のままになることがあります。この場合のインストールの確認方法を説明します。
  「プログラムの追加と削除」での確認方法|Windowsのコントロールパネルから「プログラムの追加と削除」を呼び出し、JDK5 がインストールされていることを確認してください。
@@ -518,7 +530,8 @@ Java の CORBA ではデータを100kBで分割するので、これを超える
 
 ### Unix
 
-&aname(javafedora);
+<a id="javafedora"></a>
+
 #### FedoraCore で Java をインストールする際の対応 
 OS が FedoraCore の場合、yum にて Java をインストールすると GCJ (The GNU Compiler for Java ) がインストールされてしまい、その GCJ を使用するといくつかの不具合が生じる事があります。~
 不具合が発生した場合は、まず、Oracle の Java が使用されているかの確認をしてください。

@@ -51,7 +51,9 @@ flipMode  Specifies the flipping method:
   flipMode < 0: Flip around both axes (vertical and horizontal flip)
 ```
 
-### Component Specification &aname(flip_info);
+<a id="flip_info"></a>
+
+### Component Specification
 
 The component we are about to create will be called the **Flip Component**.
 

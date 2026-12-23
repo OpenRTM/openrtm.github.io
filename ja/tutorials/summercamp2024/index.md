@@ -416,7 +416,8 @@ IT分野の勉強会で一般に「もくもく会」（集まって個人個人
   - 最終成果報告会の発表資料にモデルが含まれていればそれでも結構です
 
 
-&aname(entry);
+<a id="entry"></a>
+
 <!-- ** サマーキャンプ2024申し込み (8/12(月)〆切) -->
 
 <!-- 本ページのフォームからRTミドルウェアサマーキャンプにお申し込み下さい． -->
@@ -462,7 +463,8 @@ IT分野の勉強会で一般に「もくもく会」（集まって個人個人
 
 ## 開発成果
 
-&aname(summercamp2024_group1);
+<a id="summercamp2024_group1"></a>
+
 ### グループ1
 
 - **課題**: 鬼ごっこゲーム
@@ -483,7 +485,8 @@ IT分野の勉強会で一般に「もくもく会」（集まって個人個人
 <!-- [video:https://www.youtube.com/watch?v=yscOc2cxrpM width:640] -->
 <!-- </nowiki> -->
 
-&aname(summercamp2024_group2);
+<a id="summercamp2024_group2"></a>
+
 ### グループ2
 
 - **課題**: 自動駐車ロボット
@@ -504,7 +507,8 @@ IT分野の勉強会で一般に「もくもく会」（集まって個人個人
 <!-- [video:https://www.youtube.com/watch?v=I11bmg56PUM width:640] -->
 <!-- </nowiki> -->
 
-&aname(summercamp2024_group3);
+<a id="summercamp2024_group3"></a>
+
 ### グループ3
 
 - **課題**: 自律移動ロボットの遠隔管理システム
@@ -527,7 +531,8 @@ IT分野の勉強会で一般に「もくもく会」（集まって個人個人
 
 <!-- ---- -->
 
-&aname(summercamp2024_group4);
+<a id="summercamp2024_group4"></a>
+
 ### グループ4
 
 - **課題**: 迷路から自動で脱出できるロボット

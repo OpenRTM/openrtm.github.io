@@ -59,7 +59,8 @@ This may be improved by restarting the PC or uninstalling all of OpenRTM-aist an
 
 ## UNIX
 
-&aname(fedoraNS);
+<a id="fedoraNS"></a>
+
 ### An error is displayed in the NameService View of RTSystemEditor on FedoraCore
 If the OS is FedoraCore, installing Java with yum may install GCJ (The GNU Compiler for Java), and if that GCJ is used, an error may be displayed in the NameService View of RTSystemEditor.~
 If an error is displayed, first check whether Oracle Java is being used.~
@@ -72,7 +73,8 @@ If you want to use Oracle Java only with Eclipse, download jdk-xxx-linux-i586.bi
 <br>
 <br>
 
-&aname(javafedora);
+<a id="javafedora"></a>
+
 ### Handling Java installation on FedoraCore 
 If the OS is FedoraCore, installing Java with yum may install GCJ (The GNU Compiler for Java), and using that GCJ may cause several problems.~
 If problems occur, first check whether Oracle Java is being used.

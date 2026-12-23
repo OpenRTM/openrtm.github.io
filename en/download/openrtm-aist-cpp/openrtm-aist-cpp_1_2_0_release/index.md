@@ -174,7 +174,8 @@ Only Japanese page.
 <!-- GUI ツールを使って設定することができます。使い方は [[VCVerChanger:/ja/node/6136]] のページで解説しています。 -->
 <!-- &br; -->
 
-&aname(vc2013_install);
+<a id="vc2013_install"></a>
+
 #### Visual Studio のダウンロード・インストール
 
 Microsoftのダウンロードページから Visual Studio Community 2017 をダウンロードできます。
@@ -296,7 +297,8 @@ Fedora　の場合
 
 ダウンロード方法・インストール方法については、[OpenRTM-aist (C++版) 1.x系のインストール]({{ site.baseurl }}/en/doc/installation/install_1_1/cpp_1_1) をご覧くだい。
 
-&aname(src);
+<a id="src"></a>
+
 ## ソースコード
 
 <table class="table-alt">

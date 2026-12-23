@@ -136,7 +136,8 @@ RTミドルウエアはロボットシステムの構築を効率化するソフ
 
 - [RTM_Tutorial.zip](https://github.com/OpenRTM/RTM_Tutorial/releases/download/tutorial20250604/RTM_Tutorial.zip)
 
-&aname(install);
+<a id="install"></a>
+
 
 ### インストールするソフトウェア
 #### Windowsの場合
@@ -239,7 +240,8 @@ RTミドルウエアはロボットシステムの構築を効率化するソフ
 - [受講者用マニュアル](https://nobu19800.github.io/RTM_Tutorial_Zoom/audience_manual.html)
 <br>
 
-&aname(entry);
+<a id="entry"></a>
+
 ## 講習会申し込み方法
 
 <!-- connpassから参加申し込みを行ってください。 -->

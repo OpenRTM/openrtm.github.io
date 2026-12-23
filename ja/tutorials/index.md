@@ -7,7 +7,8 @@ title: 講習会
 <div align="right"><a href="training.png"><img src="training.png" width="15%;" align="right"></a></div>
 OpenRTM-aistを使ってコンポーネントの作り方を習得するための講習会を不定期に行っています。受講者がPCを持参して、カメラやLEGO等をRTコンポーネント化して動かす実習形式の講習会です。出張講習会、出張講演も承っています。ご連絡は[こちら](mailto:n-ando@aist.go.jp)まで。
 
-&aname(training);
+<a id="training"></a>
+
 
 ## 講習会案内
 
@@ -20,7 +21,8 @@ OpenRTM-aistを使ってコンポーネントの作り方を習得するため�
 
 
 
-&aname(past-training);
+<a id="past-training"></a>
+
 
 ## 過去の講習会
 <!-- - [[:/ja/node/]] -->

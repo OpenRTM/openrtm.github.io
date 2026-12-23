@@ -42,7 +42,8 @@ rtc.conf の設定に問題があります。rtc.conf の設定を以下のよ�
 <br>
 <br>
 
-&aname(pythonusage);
+<a id="pythonusage"></a>
+
 ### rtm-naming.py を実行したら、omniNames で "usage:" と表示される  
 **現象：rtm-naming.pyを"C**: \Documents and Settings\Hoge\My Documents"等、空白が入っているディレクトリーから実行した場合、omniNamesは "usage:" を表示して終了してしまいます。
 
@@ -59,12 +60,14 @@ rtc.conf の設定に問題があります。rtc.conf の設定を以下のよ�
 <br>
 <br>
 
-&aname(pythonexe);
+<a id="pythonexe"></a>
+
 ### python.exeが起動しない  
 環境変数 Path に Python インストールフォルダーを追加しておいてください (C:\Python26など)。
 <br>
 <br>
-&aname(python);
+<a id="python"></a>
+
 ### Cygwin をインストールしている環境では python.exe が複数存在する場合がある 
 Cygwin をインストールしている環境では、Cygwin上にも python.exe が存在する場合があります。その場合は、通例 Cygwin上の python.exe へのサーチパスが優先されるよう設定されるため、環境変数 Path を適切に設定しているのにもかかわらず、今回導入したはずの Python とは違うバージョンの（すなわちCygwin上の）python.exe が起動してしまう場合があります。この場合、Python のバージョンの違いによる不具合が発生してしまいます。この問題は非常に原因が特定しづらいのが特徴です。このように Cygwin などをインストールしている環境で OpenRTM-aist Python版を使う場合は、該当バージョンの Pythonインストールフォルダーから python.exe が起動していることを確認してください。
 
@@ -74,13 +77,15 @@ Cygwin をインストールしている環境では、Cygwin上にも python.ex
 <br>
 <br>
 
-&aname(MSVCerror);
+<a id="MSVCerror"></a>
+
 ### 「MSVCP71.dll が見つからなかったため、…」というエラーで終了する 
 WINDOWS\system32フォルダー内に msvcp71.dll がないために発生するエラーです。msvcp71.dll を[こちら ](http://www.vector.co.jp/soft/win95/util/se435079.html)から入手してください。
 <br>
 <br>
 
-&aname(rtc.conf);
+<a id="rtc.conf"></a>
+
 ### 「Can't open file: ./rtc.conf」などと表示される
 :現象：RTコンポーネントの起動フォルダー（あるいはサーチパス上）に rtc.conf が見つからないため、起動できない状態です。
 この場合、次のように表示されます。

@@ -75,8 +75,8 @@ rtsprofile は Python の標準スタイルに従います。[PEP8](http://www.p
 
 サンプルは[rtshellのソース](https://github.com/OpenRTM/rtshell)を参照してください。
 
-&aname(repo);
-<a name="repo">
+<a id="repo"></a>
+
 ## リポジトリ 
 
 最新版のソースは[githubでGitのリポジトリ](http://github.com/gbiggs/rtsprofile)にあります。「Download source」をクリックしてダウンロードをすることができます。

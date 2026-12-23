@@ -19,7 +19,9 @@ If you already have version 0.4.x installed, it must be uninstalled prior to ins
   /usr/lib/python[2.4,2.5,2.6]/site-packages/OpenRTM
 ```
 
-## &aname(source){Source code};
+<a id="source"></a>
+
+## Source code
 <table class="table-alt">
   <tr>
     <td>Python source code</td>
@@ -34,7 +36,9 @@ If you already have version 0.4.x installed, it must be uninstalled prior to ins
 </table>
 
 ## Packages
-### &aname(winpkg){Windows installer (For Python 2.4, 2.5 and 2.6)};
+<a id="winpkg"></a>
+
+### Windows installer (For Python 2.4, 2.5 and 2.6)
 
 To install using OpenRTM-aist-Python-1.0.0.msi, Python version 2.4, 2.5 or 2.6 is necessary. The OpenRTM-aist-Python-1.0.0.msi installer will detect the installed Python versions and install OpenRTM-aist and omniORBpy into each of them. There is no need to install omniORBpy separately.
 
@@ -61,7 +65,9 @@ To install using OpenRTM-aist-Python-1.0.0.msi, Python version 2.4, 2.5 or 2.6 i
   </tr>
 </table>
 
-### &aname(linuxpkg){Linux packages};
+<a id="linuxpkg"></a>
+
+### Linux packages
 
 Openrtm.org provides repositories containing packages for Debian, Fedora, Ubuntu and Vine Linux. Please see the following pages for details.
 
@@ -97,7 +103,9 @@ Openrtm.org provides repositories containing packages for Debian, Fedora, Ubuntu
   </tr>
 </table>
 
-## Release notes: 1.0.0-RELEASE&aname(note);
+<a id="note"></a>
+
+## Release notes: 1.0.0-RELEASE
 
 1.0.0, the newest version of OpenRTM-aist for Python, was released on the 7th of May 2010. This release conforms with the OMG RTC Specification version 1.0 released in April, 2008.
 

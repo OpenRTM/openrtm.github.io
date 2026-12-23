@@ -112,7 +112,8 @@ Then, as shown below, the number entered in ConsoleIn appears in the ConsoleOut 
 <div align="center"><a href="consoleout_window.png"><img src="consoleout_window.png" width="70%;"></a></div>
 <div align="center"><strong>ConsoleOut Display on the Raspberry Pi Side</strong></div>
 
-&aname(trouble);
+<a id="trouble"></a>
+
 
 ### Troubleshooting
 

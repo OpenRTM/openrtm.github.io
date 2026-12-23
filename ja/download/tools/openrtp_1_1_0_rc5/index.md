@@ -21,7 +21,8 @@ title: openrtp 1.1.0-rc5
 
 手順については[更新方法]({{ site.baseurl }}/ja/doc/toolmanuals/rtcbuilder-1_1_0/update_rtcb_1_1_0)のページをご覧下さい。
 
-&aname(package);
+<a id="package"></a>
+
 ## 全部入りパッケージ
 
 ### Eclipse-3.8ベース
@@ -137,7 +138,8 @@ Linux版やMac OS X版ではこれらIDLの場所を得るために、環境変�
 
 
 <br>
-&aname(binary);
+<a id="binary"></a>
+
 ## jarファイル
 
 <table class="table-alt">

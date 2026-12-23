@@ -61,7 +61,8 @@ JDKは、OpenJDK と OracleJDK のいずれかをインストールします。�
 <br>
 
 ### Ubuntu 14.04
-&aname(ubuntu);
+<a id="ubuntu"></a>
+
 #### OpenJDK7
 
 apt-getでインストールできます。
@@ -122,7 +123,8 @@ OpenJDKもインストールしている場合は、選択状況を下記で確�
 <br>
 
 ### Debian 7.0 Wheezy
-&aname(debian7);
+<a id="debian7"></a>
+
 #### OpenJDK7
 
 手順は上記の Ubuntu14.04 を参照して下さい。同じ手順で設定できます。
@@ -178,7 +180,8 @@ JDKの確認
 ```
 
 ### Debian 6.0 Squeeze
-&aname(debian6);
+<a id="debian6"></a>
+
 #### OpenJDK7
 
 /etc/apt/sources.list の最後にwheezyリポジトリを追加します。
@@ -286,7 +289,9 @@ JDKの確認
 
 <br>
 
-### Fedora 20 &aname(fedora);
+<a id="fedora"></a>
+
+### Fedora 20
 #### OpenJDK7
 
 既にインストールされています。

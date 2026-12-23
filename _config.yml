@@ -99,6 +99,7 @@ exclude:
   - tmp
   - /docs # ignore /docs in theme
   - /test # ignore /test in theme
+  - bin # exclude maintenance scripts and conversion data
 keep_files:
   - .git
   - .svn

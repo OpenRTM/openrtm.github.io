@@ -14,3 +14,15 @@
 *.swp
 *.swo
 *~
+
+# Python generated files
+__pycache__/
+*.pyc
+
+# Local script backups
+/bin/*_v1.py
+
+# Generated anchor reports
+/bin/legacy_anchor_report.tsv
+/bin/legacy_anchor_report_before_apply.tsv
+/bin/legacy_anchor_validation.tsv
